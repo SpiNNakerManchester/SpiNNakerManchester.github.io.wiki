@@ -1,0 +1,11 @@
+# PyNN on SpiNNaker Installation Guide
+This guide will detail how to install the tools required to run simulations on SpiNNaker using the PyNN scripting language.  This has been tested using Fedora Linux 20 64-bit, Ubuntu Linux 14.04 LTS 64-bit and Windows 8.1 64-bit, but it should in principle work on 32-bit and 64-bit versions of Fedora and Ubuntu Linux and Windows 7 and 8.
+
+## Contents
+* [Ubuntu Linux Requirements](#Ubuntu)
+* [Fedora Linux Requirements](#Fedora)
+* [Windows Requirements](#Windows)
+* [Standard Central Installation](#Central)
+* [Virtualenv Installation](#Virtualenv)
+* [Running some examples](#Examples)
+
