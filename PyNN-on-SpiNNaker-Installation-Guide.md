@@ -11,6 +11,7 @@ This guide will detail how to install the tools required to run simulations on S
 * [Standard Central Installation](#Central)
 * [User-Only Installation](#User)
 * [Virtualenv Installation](#Virtualenv)
+* [Configuration](#Configuration)
 * [Running some examples](#Examples)
 
 ## <a name="Ubuntu"></a> Ubuntu Linux Requirements
@@ -118,3 +119,32 @@ These instructions will install the required packages in a central location.  If
 ```pip install sPyNNaker```
 2. Install pyNN-SpiNNaker  
 ```pip install pyNN-SpiNNaker```
+
+You can now [configure](#Configuration) your environment.
+
+## <a name="User"></a> User-only Installation
+These instructions will install the required packages only for the current user (in your home directory).  This can avoid issues where you don't have root access to the machine you are installing on, or on a shared machine where the dependencies might otherwise conflict with those of other users.
+
+1. Install sPyNNaker  
+```pip install sPyNNaker --user```
+1. Install pyNN-SpiNNaker  
+```pip install pyNN-SpiNNaker --user```
+
+You can now [configure](#Configuration) your environment.
+
+## <a name="Virtualenv"></a> Virtualenv Installation
+These instructions will install the required packages only in a virtualenv.  Like the user-only installation, this can help when you don't have root access or are on a shared machine.  Additionally, it will help when you have several packages with conflicting dependencies, or those that occupy the same namespace (such as pyNN.spiNNaker if you have an older version of the toolchain).
+
+The installation of virtualenv and the linking to the external libraries is platform dependent.
+* [Ubuntu Virtualenv Installation](#UbuntuVirtualenv)
+* [32-bit Fedora Virtualenv Installation](#Fedora32Virtualenv)
+* [64-bit Fedora Virtualenv Installation](#Fedora64Virtualenv)
+* [Mac OS X Virtualenv Installation)(#MacOSXVirtualEnv)
+* [Windows Virtualenv Installation](#WindowsVirtualenv)
+
+### <a name="UbuntuVirtualenv"></a>
+
+1. Install virtualenv (you may need to be root on Linux or Mac or have Administrator access on Windows)  
+```pip install virtualenv```
+1. Create a virtualenv; <name> in the following can be replaced by the name of your choice  
+```virtualenv <name>``` 
