@@ -10,6 +10,8 @@ This guide will detail how to install the tools required to run simulations on S
 * [Running some examples](#Examples)
 
 ## <a name="Ubuntu"></a> Ubuntu Linux Requirements
-1. Install Python
-
+1. Install Python  
 ```sudo apt-get install python27```
+
+1. Install numpy  
+```sudo apt-get install python-numpy```
