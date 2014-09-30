@@ -43,7 +43,7 @@ Continue to the [Standard Central Installation](#Central) or [Virtualenv Install
 1. Download and install [numpy](https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win32/numpy-MKL-1.8.1.win32-py2.7.exe)
 1. Download and install [setuptools](https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win32/setuptools-5.8.win32-py2.7.exe) and [pip] (https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win32/pip-1.5.6.win32-py2.7.exe)
 1. *Optional:* Download and install gtk and pygtk (only necessary for live visualisation)
-    1. Extract [gtk](https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win32/gtk.-bundle_2.22.1-20101227_win32.zip) to the location of your choice (C:\ is recommended)
+    1. Extract [gtk](https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win32/gtk.-bundle_2.22.1-20101227_win32.zip) to the location of your choice (C:\gtk\ is recommended)
     1. Download and install
 [py2cairo](https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win32/py2cairo-1.10.0.win32-py2.7.exe),
 [pygobject](https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win32/pygobject-2.28.6.win32-py2.7.exe) and 
@@ -64,7 +64,7 @@ Continue to the [Standard Central Installation](#Central) or [Virtualenv Install
 1. *Optional:* Download and install gtk (only necessary for live visualisation)
     1. Extract 
 [gtk](https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win64/gtk+-bundle_2.22.1-20101229_win64.zip)
-to the location of your choice (C:\ is recommended)
+to the location of your choice (C:\gtk\ is recommended)
     1. Download and install 
 [py2cairo](https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win64/py2cairo-1.10.0.win-amd64-py2.7.exe), 
 [pygobject](https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win64/pygobject-2.28.6.win-amd64-py2.7.exe) and 
