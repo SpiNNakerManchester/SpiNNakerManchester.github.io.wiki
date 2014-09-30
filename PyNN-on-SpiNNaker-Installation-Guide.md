@@ -20,9 +20,10 @@ This guide will detail how to install the tools required to run simulations on S
 ```sudo apt-get install python-gtk2```
 1. *Optional:* Install matplotlib (often used in PyNN scripts for plotting graphs)  
 ```sudo apt-get install python-matplotlib```
+
 Continue to the [Standard Central Installation](#Central) or [Virtualenv Installation](#Virtualenv) to install the remaining requirements.
 
-## <a name="Fedora">
+## <a name="Fedora"></a> Fedora Linux Requirements
 1. Install Python  
 ```sudo yum install python```
 1. Install numpy  
@@ -33,4 +34,8 @@ Continue to the [Standard Central Installation](#Central) or [Virtualenv Install
 ```sudo yum install pygtk2```
 1. *Optional:* Install matplotlib (often used in PyNN scripts for plotting graphs)  
 ```sudo apt-get install python-matplotlib```
+
 Continue to the [Standard Central Installation](#Central) or [Virtualenv Installation](#Virtualenv) to install the remaining requirements.
+
+## <a name="Windows"></a> Windows Requirements
+1. 
