@@ -1,14 +1,15 @@
 # PyNN on SpiNNaker Installation Guide
-This guide will detail how to install the tools required to run simulations on SpiNNaker using the PyNN scripting language.  This has been tested using Fedora Linux 20 64-bit, Ubuntu Linux 14.04 LTS 64-bit and Windows 8.1 64-bit, but it should in principle work on 32-bit and 64-bit versions of Fedora and Ubuntu Linux and Windows 7 and 8.
+This guide will detail how to install the tools required to run simulations on SpiNNaker using the PyNN scripting language.  This has been tested using Fedora Linux 20 64-bit, Ubuntu Linux 14.04 LTS 64-bit, Windows 8.1 64-bit, and Mac OS X Mavericks, but it should in principle work on 32-bit and 64-bit versions of Fedora and Ubuntu Linux, Windows 7 and 8, and Mac OS X.
 
 ## Contents
 * [Ubuntu Linux Requirements](#Ubuntu)
 * [Fedora Linux Requirements](#Fedora)
+* [Mac OS X Requirements](#MacOSX)
 * [32-bit Windows Requirements](#Windows32)
 * [64-bit Windows Requirements](#Windows64)
 * [Windows PATH settings](#WindowsPath)
 * [Standard Central Installation](#Central)
-* [User-Only Installation)(#User)
+* [User-Only Installation](#User)
 * [Virtualenv Installation](#Virtualenv)
 * [Running some examples](#Examples)
 
@@ -37,6 +38,29 @@ Continue to the [Standard Central Installation](#Central), [User-only Installati
 ```sudo yum install pygtk2```
 1. *Optional:* Install matplotlib (often used in PyNN scripts for plotting graphs)  
 ```sudo apt-get install python-matplotlib```
+
+Continue to the [Standard Central Installation](#Central), [User-only Installation](#User) or [Virtualenv Installation](#Virtualenv) to install the remaining requirements.
+
+## <a name="MacOSX"></a> Mac OS X Requirements
+1. Download and install <a href="https://www.macports.org/install.php" target="_blank">MacPorts</a>
+1. Install python  
+```
+sudo port install python27
+sudo port select --set python python27
+```
+1. Install numpy  
+```
+sudo port install py27-numpy  
+```
+1. Install pip
+```
+sudo port install py27-pip
+sudo port select --set pip pip27
+```
+1. *Optional:* Install gtk (only necessary for live visualisation)  
+```sudo port install py27-pygtk```
+1. *Optional:* Install matplotlib (often used in PyNN scripts for plotting graphs)  
+```sudo apt-get install py27-matplotlib```
 
 Continue to the [Standard Central Installation](#Central), [User-only Installation](#User) or [Virtualenv Installation](#Virtualenv) to install the remaining requirements.
 
@@ -100,4 +124,3 @@ These instructions will install the required packages in a central location.  If
 ```pip install sPyNNaker```
 2. Install pyNN-SpiNNaker  
 ```pip install pyNN-SpiNNaker```
-
