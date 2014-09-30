@@ -14,7 +14,23 @@ This guide will detail how to install the tools required to run simulations on S
 ```sudo apt-get install python27```
 1. Install numpy  
 ```sudo apt-get install python-numpy```
+1. Install setuptools  
+```sudo apt-get install python-setuptools```
 1. *Optional:* Install gtk (only necessary for Live Visualisation)  
 ```sudo apt-get install python-gtk2```
 1. *Optional:* Install matplotlib (often used in PyNN scripts for plotting graphs)  
 ```sudo apt-get install python-matplotlib```
+Continue to the [Standard Central Installation](#Central) or [Virtualenv Installation](#Virtualenv) to install the remaining requirements.
+
+## <a name="Fedora">
+1. Install Python  
+```sudo yum install python```
+1. Install numpy  
+```sudo yum install numpy```
+1. Install setuptools  
+```sudo yum install python-setuptools```
+1. *Optional:* Install gtk (only necessary for Live Visualisation)  
+```sudo yum install pygtk2```
+1. *Optional:* Install matplotlib (often used in PyNN scripts for plotting graphs)  
+```sudo apt-get install python-matplotlib```
+Continue to the [Standard Central Installation](#Central) or [Virtualenv Installation](#Virtualenv) to install the remaining requirements.
