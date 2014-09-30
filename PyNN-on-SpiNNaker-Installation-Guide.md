@@ -8,6 +8,7 @@ This guide will detail how to install the tools required to run simulations on S
 * [64-bit Windows Requirements](#Windows64)
 * [Windows PATH settings](#WindowsPath)
 * [Standard Central Installation](#Central)
+* [User-Only Installation)(#User)
 * [Virtualenv Installation](#Virtualenv)
 * [Running some examples](#Examples)
 
@@ -23,7 +24,7 @@ This guide will detail how to install the tools required to run simulations on S
 1. *Optional:* Install matplotlib (often used in PyNN scripts for plotting graphs)  
 ```sudo apt-get install python-matplotlib```
 
-Continue to the [Standard Central Installation](#Central) or [Virtualenv Installation](#Virtualenv) to install the remaining requirements.
+Continue to the [Standard Central Installation](#Central), [User-only Installation](#User) or [Virtualenv Installation](#Virtualenv) to install the remaining requirements.
 
 ## <a name="Fedora"></a> Fedora Linux Requirements
 1. Install Python  
@@ -37,7 +38,7 @@ Continue to the [Standard Central Installation](#Central) or [Virtualenv Install
 1. *Optional:* Install matplotlib (often used in PyNN scripts for plotting graphs)  
 ```sudo apt-get install python-matplotlib```
 
-Continue to the [Standard Central Installation](#Central) or [Virtualenv Installation](#Virtualenv) to install the remaining requirements.
+Continue to the [Standard Central Installation](#Central), [User-only Installation](#User) or [Virtualenv Installation](#Virtualenv) to install the remaining requirements.
 
 ## <a name="Windows32"></a> 32-bit Windows Requirements
 1. Download and install [Python](https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win32/python-2.7.6.msi)
@@ -90,4 +91,13 @@ Continue to [edit your PATH](#WindowsPath), before installing the remaining requ
     1. Add the new directory by putting it before the existing string, followed by a single semi-colon; if you installed the dependencies to the default/recommended locations, prepend Path with:   
 ```C:\Python27;C:\Python27\Scripts;C:\gtk\bin; ```
 
-Continue to the [Standard Central Installation](#Central) or [Virtualenv Installation](#Virtualenv) to install the remaining requirements.
+Continue to the [Standard Central Installation](#Central), [User-only Installation](#User) or [Virtualenv Installation](#Virtualenv) to install the remaining requirements.
+
+## <a name="Central"></a> Standard Central Installation
+These instructions will install the required packages in a central location.  If you are installing on Linux, you must have root access to do this (or prepend each command with ```sudo ```), and Windows users should run these commands from a command prompt run as Administrator (right-click the shortcut for the command prompt and select "Run as administrator").
+
+1. Install sPyNNaker  
+```pip install sPyNNaker```
+2. Install pyNN-SpiNNaker  
+```pip install pyNN-SpiNNaker```
+
