@@ -6,6 +6,7 @@ This guide will detail how to install the tools required to run simulations on S
 * [Fedora Linux Requirements](#Fedora)
 * [32-bit Windows Requirements](#Windows32)
 * [64-bit Windows Requirements](#Windows64)
+* [Windows PATH settings](#WindowsPath)
 * [Standard Central Installation](#Central)
 * [Virtualenv Installation](#Virtualenv)
 * [Running some examples](#Examples)
@@ -55,7 +56,7 @@ Continue to the [Standard Central Installation](#Central) or [Virtualenv Install
 [six](https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win32/six-1.6.1.win32-py2.7.exe) and 
 [matplotlib](https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win32/matplotlib-1.3.1.win32-py2.7.exe)
 
-Continue to the [Standard Central Installation](#Central) or [Virtualenv Installation](#Virtualenv) to install the remaining requirements.
+Continue to [edit your PATH](#WindowsPath), before installing the remaining requirements.
 
 ## <a name="Windows64"></a> 64-bit Windows Requirements
 1. Download and install [Python](https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win64/python-2.7.6.amd64.msi)
@@ -75,5 +76,18 @@ to the location of your choice (C:\gtk\ is recommended)
 [pyparsing](https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win64/pyparsing-2.0.2.win-amd64-py2.7.exe), 
 [six](https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win64/six-1.6.1.win-amd64-py2.7.exe) and 
 [matplotlib](https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win64/matplotlib-1.3.1.win-amd64-py2.7.exe)
+
+Continue to [edit your PATH](#WindowsPath), before installing the remaining requirements.
+
+## <a name="WindowsPath"></a> Windows Path Settings
+1. Edit your PATH environment variable to include the Python27, Python27\Scripts and (if installed) gtk\bin directories.
+    1. Go to "Control Panel"
+    1. Go to "System" (may be under "System and Security")
+    1. Select "Advanced System Settings"
+    1. Select "Environment Variables"
+    1. Select the "Path" in the "System Variables" box at the bottom
+    1. Click on "Edit"
+    1. Add the new directory by putting it before the existing string, followed by a single semi-colon; if you installed the dependencies to the default/recommended locations, prepend Path with:   
+```C:\Python27;C:\Python27\Scripts;C:\gtk\bin; ```
 
 Continue to the [Standard Central Installation](#Central) or [Virtualenv Installation](#Virtualenv) to install the remaining requirements.
