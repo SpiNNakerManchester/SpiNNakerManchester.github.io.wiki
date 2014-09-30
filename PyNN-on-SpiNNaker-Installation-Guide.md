@@ -11,4 +11,4 @@ This guide will detail how to install the tools required to run simulations on S
 
 ## <a name="Ubuntu"></a> Ubuntu Linux Requirements
 1. Install Python
-    `sudo apt-get install python27`
+    sudo apt-get install python27
