@@ -44,19 +44,13 @@ Continue to the [Standard Central Installation](#Central), [User-only Installati
 ## <a name="MacOSX"></a> Mac OS X Requirements
 1. Download and install <a href="https://www.macports.org/install.php" target="_blank">MacPorts</a>
 1. Install python  
-```
-sudo port install python27
-sudo port select --set python python27
-```
+```sudo port install python27```  
+```sudo port select --set python python27```
 1. Install numpy  
-```
-sudo port install py27-numpy  
-```
-1. Install pip
-```
-sudo port install py27-pip
-sudo port select --set pip pip27
-```
+```sudo port install py27-numpy```
+1. Install pip  
+```sudo port install py27-pip```  
+```sudo port select --set pip pip27```
 1. *Optional:* Install gtk (only necessary for live visualisation)  
 ```sudo port install py27-pygtk```
 1. *Optional:* Install matplotlib (often used in PyNN scripts for plotting graphs)  
