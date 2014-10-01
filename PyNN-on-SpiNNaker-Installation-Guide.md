@@ -143,8 +143,10 @@ The installation of virtualenv and the linking to the external libraries is plat
 * [Windows Virtualenv Installation](#WindowsVirtualenv)
 
 ### <a name="UbuntuVirtualenv"></a> Ubuntu Virtualenv Installation
-
-1. Install virtualenv (you may need to be root on Linux or Mac or have Administrator access on Windows)  
-```pip install virtualenv```
+1. Install virtualenv 
+```sudo pip install virtualenv```
 1. Create a virtualenv; <name> in the following can be replaced by the name of your choice  
-```virtualenv <name>``` 
+```virtualenv <name>```
+1. Activate the virtualenv  
+```source <name>\bin\activate
+1. Link numpy, matplotlib (optional) and gtk (optional) to the virtualenv: 
