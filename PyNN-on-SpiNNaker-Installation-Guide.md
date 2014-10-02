@@ -117,8 +117,10 @@ These instructions will install the required packages in a central location.  If
 
 1. Install sPyNNaker  
 ```pip install sPyNNaker```
-2. Install pyNN-SpiNNaker  
+1. Install pyNN-SpiNNaker  
 ```pip install pyNN-SpiNNaker```
+1. *Optional:* Install Visualiser (only if you also chose to install gtk)  
+```pip install Visualiser```
 
 You can now [configure](#Configuration) your environment.
 
@@ -129,6 +131,8 @@ These instructions will install the required packages only for the current user 
 ```pip install sPyNNaker --user```
 1. Install pyNN-SpiNNaker  
 ```pip install pyNN-SpiNNaker --user```
+1. *Optional:* Install Visualiser (only if you also chose to install gtk)  
+```pip install Visualiser --user```
 
 You can now [configure](#Configuration) your environment.
 
@@ -148,5 +152,13 @@ The installation of virtualenv and the linking to the external libraries is plat
 1. Create a virtualenv; <name> in the following can be replaced by the name of your choice  
 ```virtualenv <name>```
 1. Activate the virtualenv  
-```source <name>\bin\activate
-1. Link numpy, matplotlib (optional) and gtk (optional) to the virtualenv: 
+```source <name>\bin\activate```
+1. Link numpy to the virtualenv  
+```ln -s /usr/lib/python2.7/site-packages/numpy $VIRTUAL_ENV/lib/python2.7/site-packages/numpy```  
+```ln -s /usr/lib/python2.7/site-packages/numpy-1.8.0-py2.7.egg-info $VIRTUAL_ENV/lib/python2.7/site-packages/numpy-1.8.0-py2.7.egg-info```
+1. *Optional:* link gtk to the virtualenv  
+```ln -s /usr/lib/python2.7/dist-packages/$1 $VIRTUAL_ENV/lib/python2.7/site-packages/$1```  
+```ln -s /usr/lib/python2.7/dist-packages/$1 $VIRTUAL_ENV/lib/python2.7/site-packages/$1```  
+```ln -s /usr/lib/python2.7/dist-packages/$1 $VIRTUAL_ENV/lib/python2.7/site-packages/$1```  
+```ln -s /usr/lib/python2.7/dist-packages/$1 $VIRTUAL_ENV/lib/python2.7/site-packages/$1```  
+```ln -s /usr/lib/python2.7/dist-packages/$1 $VIRTUAL_ENV/lib/python2.7/site-packages/$1```  
