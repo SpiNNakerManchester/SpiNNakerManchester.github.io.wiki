@@ -157,8 +157,8 @@ The installation of virtualenv and the linking to the external libraries is plat
 ```ln -s /usr/lib/python2.7/site-packages/numpy $VIRTUAL_ENV/lib/python2.7/site-packages/numpy```  
 ```ln -s /usr/lib/python2.7/site-packages/numpy-1.8.0-py2.7.egg-info $VIRTUAL_ENV/lib/python2.7/site-packages/numpy-1.8.0-py2.7.egg-info```
 1. *Optional:* link gtk to the virtualenv  
-```ln -s /usr/lib/python2.7/dist-packages/$1 $VIRTUAL_ENV/lib/python2.7/site-packages/$1```  
-```ln -s /usr/lib/python2.7/dist-packages/$1 $VIRTUAL_ENV/lib/python2.7/site-packages/$1```  
-```ln -s /usr/lib/python2.7/dist-packages/$1 $VIRTUAL_ENV/lib/python2.7/site-packages/$1```  
-```ln -s /usr/lib/python2.7/dist-packages/$1 $VIRTUAL_ENV/lib/python2.7/site-packages/$1```  
-```ln -s /usr/lib/python2.7/dist-packages/$1 $VIRTUAL_ENV/lib/python2.7/site-packages/$1```  
+```ln -s /usr/lib/python2.7/dist-packages/cairo $VIRTUAL_ENV/lib/python2.7/site-packages/cairo```  
+```ln -s /usr/lib/python2.7/dist-packages/glib $VIRTUAL_ENV/lib/python2.7/site-packages/glib```  
+```ln -s /usr/lib/python2.7/dist-packages/gobject $VIRTUAL_ENV/lib/python2.7/site-packages/gobject```  
+```ln -s /usr/lib/python2.7/dist-packages/gtk-2.0 $VIRTUAL_ENV/lib/python2.7/site-packages/gtk-2.0```  
+```ln -s /usr/lib/python2.7/dist-packages/pygtk.pth $VIRTUAL_ENV/lib/python2.7/site-packages/pygtk.pth```
