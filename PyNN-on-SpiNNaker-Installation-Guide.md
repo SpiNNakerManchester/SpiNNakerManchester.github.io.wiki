@@ -174,6 +174,8 @@ The installation of virtualenv and the linking to the external libraries is plat
 1. *Optional:* Install Visualiser (only if you also chose to install gtk)  
 ```pip install Visualiser```
 
+You can now [configure](#Configuration) your environment.
+
 ### <a name="Fedora32Virtualenv"></a> 32-bit Fedora Virtualenv Installation
 1. Install virtualenv 
 ```sudo pip install virtualenv```
@@ -201,6 +203,8 @@ The installation of virtualenv and the linking to the external libraries is plat
 ```pip install pyNN-SpiNNaker```
 1. *Optional:* Install Visualiser (only if you also chose to install gtk)  
 ```pip install Visualiser```
+
+You can now [configure](#Configuration) your environment.
 
 ### <a name="Fedora64Virtualenv"></a> 64-bit Fedora Virtualenv Installation
 1. Install virtualenv 
@@ -230,6 +234,8 @@ The installation of virtualenv and the linking to the external libraries is plat
 1. *Optional:* Install Visualiser (only if you also chose to install gtk)  
 ```pip install Visualiser```
 
+You can now [configure](#Configuration) your environment.
+
 ### <a name="MacOSXVirtualenv"></a> Mac OS X Virtualenv Installation
 1. Install virtualenv 
 ```sudo pip install virtualenv```
@@ -257,6 +263,8 @@ The installation of virtualenv and the linking to the external libraries is plat
 ```pip install pyNN-SpiNNaker```
 1. *Optional:* Install Visualiser (only if you also chose to install gtk)  
 ```pip install Visualiser```
+
+You can now [configure](#Configuration) your environment.
 
 ### <a name="WindowsVirtualenv"></a> Windows Virtualenv Installation
 1. Open a console as administrator and cd to your home directory  
@@ -287,6 +295,8 @@ The installation of virtualenv and the linking to the external libraries is plat
 ```pip install pyNN-SpiNNaker```
 1. *Optional:* Install Visualiser (only if you also chose to install gtk)  
 ```pip install Visualiser```
+
+You can now [configure](#Configuration) your environment.
 
 ## <a name="Configuration"></a> Configuration
 When SpyNNaker is first called, if a configuration file is not found, it will create one in your home directory and exit.  It is possible to ask SpyNNaker to do this before you run your first simulation as follows:  
