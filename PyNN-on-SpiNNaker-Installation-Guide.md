@@ -162,7 +162,10 @@ The installation of virtualenv and the linking to the external libraries is plat
 ```ln -s /usr/lib/python2.7/dist-packages/gobject $VIRTUAL_ENV/lib/python2.7/site-packages/gobject```  
 ```ln -s /usr/lib/python2.7/dist-packages/gtk-2.0 $VIRTUAL_ENV/lib/python2.7/site-packages/gtk-2.0```  
 ```ln -s /usr/lib/python2.7/dist-packages/pygtk.pth $VIRTUAL_ENV/lib/python2.7/site-packages/pygtk.pth```
-1. *Optional:* link matplotlib to the virtualenv (only if you chose to install matplotlib)  
+1. *Optional:* link matplotlib to the virtualenv and install dependencies (only if you chose to install matplotlib)  
+```pip install python-dateutil```  
+```pip install pyparsing```  
+```pip install six```  
 ```ln -s /usr/lib/python2.7/dist-packages/matplotlib $VIRTUAL_ENV/lib/python2.7/site-packages/matplotlib```
 1. Install sPyNNaker  
 ```pip install sPyNNaker```
@@ -187,7 +190,10 @@ The installation of virtualenv and the linking to the external libraries is plat
 ```ln -s /usr/lib/python2.7/site-packages/gobject $VIRTUAL_ENV/lib/python2.7/site-packages/gobject```  
 ```ln -s /usr/lib/python2.7/site-packages/gtk-2.0 $VIRTUAL_ENV/lib/python2.7/site-packages/gtk-2.0```  
 ```ln -s /usr/lib/python2.7/site-packages/pygtk.pth $VIRTUAL_ENV/lib/python2.7/site-packages/pygtk.pth```
-1. *Optional:* link matplotlib to the virtualenv (only if you chose to install matplotlib)  
+1. *Optional:* link matplotlib to the virtualenv and install dependencies (only if you chose to install matplotlib)  
+```pip install python-dateutil```  
+```pip install pyparsing```  
+```pip install six```  
 ```ln -s /usr/lib/python2.7/site-packages/matplotlib $VIRTUAL_ENV/lib/python2.7/site-packages/matplotlib```
 1. Install sPyNNaker  
 ```pip install sPyNNaker```
@@ -212,7 +218,10 @@ The installation of virtualenv and the linking to the external libraries is plat
 ```ln -s /usr/lib64/python2.7/site-packages/gobject $VIRTUAL_ENV/lib/python2.7/site-packages/gobject```  
 ```ln -s /usr/lib64/python2.7/site-packages/gtk-2.0 $VIRTUAL_ENV/lib/python2.7/site-packages/gtk-2.0```  
 ```ln -s /usr/lib64/python2.7/site-packages/pygtk.pth $VIRTUAL_ENV/lib/python2.7/site-packages/pygtk.pth```
-1. *Optional:* link matplotlib to the virtualenv (only if you chose to install matplotlib)  
+1. *Optional:* link matplotlib to the virtualenv and install dependencies (only if you chose to install matplotlib)  
+```pip install python-dateutil```  
+```pip install pyparsing```  
+```pip install six```  
 ```ln -s /usr/lib64/python2.7/site-packages/matplotlib $VIRTUAL_ENV/lib/python2.7/site-packages/matplotlib```
 1. Install sPyNNaker  
 ```pip install sPyNNaker```
@@ -229,16 +238,19 @@ The installation of virtualenv and the linking to the external libraries is plat
 1. Activate the virtualenv  
 ```source <name>\bin\activate```
 1. Link numpy to the virtualenv  
-```ln -s /usr/lib/python2.7/site-packages/numpy $VIRTUAL_ENV/lib/python2.7/site-packages/numpy```  
-```ln -s /usr/lib/python2.7/site-packages/numpy-1.8.0-py2.7.egg-info $VIRTUAL_ENV/lib/python2.7/site-packages/numpy-1.8.0-py2.7.egg-info```
+```ln -s /opt/local/Library/Frameworks/Python.framework/Versions/2.7/lib/python2.7/site-packages/numpy $VIRTUAL_ENV/lib/python2.7/site-packages/numpy```  
+```ln -s /opt/local/Library/Frameworks/Python.framework/Versions/2.7/lib/python2.7/site-packages/numpy-1.9.0-py2.7.egg-info $VIRTUAL_ENV/lib/python2.7/site-packages/numpy-1.9.0-py2.7.egg-info```
 1. *Optional:* link gtk to the virtualenv (only if you chose to install gtk)  
-```ln -s /usr/lib/python2.7/site-packages/cairo $VIRTUAL_ENV/lib/python2.7/site-packages/cairo```  
-```ln -s /usr/lib/python2.7/site-packages/glib $VIRTUAL_ENV/lib/python2.7/site-packages/glib```  
-```ln -s /usr/lib/python2.7/site-packages/gobject $VIRTUAL_ENV/lib/python2.7/site-packages/gobject```  
-```ln -s /usr/lib/python2.7/site-packages/gtk-2.0 $VIRTUAL_ENV/lib/python2.7/site-packages/gtk-2.0```  
-```ln -s /usr/lib/python2.7/site-packages/pygtk.pth $VIRTUAL_ENV/lib/python2.7/site-packages/pygtk.pth```
-1. *Optional:* link matplotlib to the virtualenv (only if you chose to install matplotlib)  
-```ln -s /usr/lib/python2.7/site-packages/matplotlib $VIRTUAL_ENV/lib/python2.7/site-packages/matplotlib```
+```ln -s /opt/local/Library/Frameworks/Python.framework/Versions/2.7/lib/python2.7/site-packages/cairo $VIRTUAL_ENV/lib/python2.7/site-packages/cairo```  
+```ln -s /opt/local/Library/Frameworks/Python.framework/Versions/2.7/lib/python2.7/site-packages/glib $VIRTUAL_ENV/lib/python2.7/site-packages/glib```  
+```ln -s /opt/local/Library/Frameworks/Python.framework/Versions/2.7/lib/python2.7/site-packages/gobject $VIRTUAL_ENV/lib/python2.7/site-packages/gobject```  
+```ln -s /opt/local/Library/Frameworks/Python.framework/Versions/2.7/lib/python2.7/site-packages/gtk-2.0 $VIRTUAL_ENV/lib/python2.7/site-packages/gtk-2.0```  
+```ln -s /opt/local/Library/Frameworks/Python.framework/Versions/2.7/lib/python2.7/site-packages/pygtk.pth $VIRTUAL_ENV/lib/python2.7/site-packages/pygtk.pth```
+1. *Optional:* link matplotlib to the virtualenv and install dependencies (only if you chose to install matplotlib)  
+```pip install python-dateutil```  
+```pip install pyparsing```  
+```pip install six```  
+```ln -s /opt/local/Library/Frameworks/Python.framework/Versions/2.7/lib/python2.7/site-packages/matplotlib $VIRTUAL_ENV/lib/python2.7/site-packages/matplotlib```
 1. Install sPyNNaker  
 ```pip install sPyNNaker```
 1. Install pyNN-SpiNNaker  
@@ -264,7 +276,10 @@ The installation of virtualenv and the linking to the external libraries is plat
 ```mklink /D %VIRTUAL_ENV%\Lib\site-packages\gobject C:\Python27\Lib\site-packages\gobject```  
 ```mklink /D %VIRTUAL_ENV%\Lib\site-packages\gtk2.0 C:\Python27\Lib\site-packages\gtk2.0```  
 ```mklink %VIRTUAL_ENV%\Lib\site-packages\pygtk.pth C:\Python27\Lib\site-packages\pygtk.pth```
-1. *Optional:* link matplotlib to the virtualenv (only if you chose to install matplotlib)  
+1. *Optional:* link matplotlib to the virtualenv and install dependencies (only if you chose to install matplotlib)  
+```pip install python-dateutil```  
+```pip install pyparsing```  
+```pip install six```  
 ```mklink /D %VIRTUAL_ENV%\Lib\site-packages\matplotlib C:\Python27\Lib\site-packages\matplotlib```  
 1. Install sPyNNaker  
 ```pip install sPyNNaker```
