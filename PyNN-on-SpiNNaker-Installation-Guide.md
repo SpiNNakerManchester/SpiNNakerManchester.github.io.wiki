@@ -266,7 +266,7 @@ The installation of virtualenv and the linking to the external libraries is plat
 1. Create a virtualenv; <name> in the following can be replaced by the name of your choice  
 ```virtualenv <name>```
 1. Activate the virtualenv  
-```<name>\Scripts\activate.bat```
+```<name>\Scripts\activate.bat ```
 1. Link numpy to the virtualenv  
 ```mklink /D %VIRTUAL_ENV%\Lib\site-packages\numpy C:\Python27\Lib\site-packages\numpy```  
 ```mklink %VIRTUAL_ENV%\Lib\site-packages\numpy-1.8.0-py2.7.egg-info C:\Python27\site-packages\numpy-1.8.0-py2.7.egg-info```
