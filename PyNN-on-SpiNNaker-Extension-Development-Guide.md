@@ -29,7 +29,7 @@ where ```<install-location>``` is the place where you extracted the file.
 
 ### <a name="MacOSXGCC"></a> C Development Environment for Mac OS X
 1. Install the arm-none-eabi toolchain  
-```port install arm-none-eabi-gcc```
+```sudo port install arm-none-eabi-gcc```
 
 ### <a name="WindowsGCC"></a> C Development Environment for Windows
 1. Download the prepackaged [MinGW Environment](https://github.com/SpiNNakerManchester/SpiNNakerManchester.github.io/releases/download/v1.0-win-dev/MinGW.zip)
@@ -38,3 +38,15 @@ where ```<install-location>``` is the place where you extracted the file.
 
 You can now use the msys.bat to start up an environment from in which you can compile C code for SpiNNaker.
 
+## SpiNNaker sark and spin1_api Libraries
+1. Download the current version of SpiNNaker Tools from [as a zip](https://github.com/SpiNNakerManchester/spinnaker_tools/archive/v1.31.zip) or [as a tar.gz](https://github.com/SpiNNakerManchester/spinnaker_tools/archive/v1.31.tar.gz)
+1. Extract the archive to the location of your choice.
+
+### <a name="setup_sark"></a> Setting up sark and spin1_api
+You will need to do the following each time you want to compile source code that uses sark and/or spin1_api.
+1. Open your terminal or development environment and navigate to the top level folder in the extracted archive (```spinnaker_tools-<version>``` where ```<version>``` is the version downloaded)
+1. Run  
+```source setup```
+
+### Compile sark and spin1_api
+You will only need to do this again if you get a new version of spinnaker_tools.
