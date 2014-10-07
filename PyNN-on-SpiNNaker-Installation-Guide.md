@@ -311,3 +311,12 @@ version = None
 Within the file, you should set ```machineName``` to the IP address or hostname of your SpiNNaker machine, and ```version``` to the version of your SpiNNaker board; this will almost certainly be "3" for a 4-chip board or "5" on a 48-chip board.
 
 ## <a name="Examples"></a> Running some examples
+1. Download the examples from [here](https://github.com/SpiNNakerManchester/PyNNExamples/archive/1.0.zip) (zip) or [here](https://github.com/SpiNNakerManchester/PyNNExamples/archive/1.0.tar.gz) (tar.gz)
+1. Extract the archive
+1. Go to the "examples" folder
+1. Run:  
+```python va_benchmark.py```
+1. You will see the system go through a series of processes from partitioning, to placement, to routing and finally to loading and running.
+1. Once the example has finished, you should see a graph, that will look something like this:  
+
+If you get the output above, you have successfully installed your system.
