@@ -28,7 +28,13 @@ If you are writing new neural models, it is likely that you will need to compile
 where ```<install-location>``` is the place where you extracted the file.
 
 ### <a name="MacOSXGCC"></a> C Development Environment for Mac OS X
-1. 
+1. Install the arm-none-eabi toolchain  
+```port install arm-none-eabi-gcc```
 
 ### <a name="WindowsGCC"></a> C Development Environment for Windows
-1. Download 
+1. Download the prepackaged [MinGW Environment](https://github.com/SpiNNakerManchester/SpiNNakerManchester.github.io/releases/download/v1.0-win-dev/MinGW.zip)
+1. Extract the downloaded archive to the location of your choice
+1. Create a shortcut to MinGW/msys/1.0/msys.bat and add it to your start menu
+
+You can now use the msys.bat to start up an environment from in which you can compile C code for SpiNNaker.
+
