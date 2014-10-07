@@ -318,5 +318,5 @@ Within the file, you should set ```machineName``` to the IP address or hostname 
 ```python va_benchmark.py```
 1. You will see the system go through a series of processes from partitioning, to placement, to routing and finally to loading and running.
 1. Once the example has finished, you should see a graph, that will look something like this:  
-
+![VABenchmarkSpikes](va_benchmark.png)
 If you get the output above, you have successfully installed your system.
