@@ -51,7 +51,7 @@ where ```<install-location>``` is the place where you extracted the file.
 1. Install the arm-none-eabi toolchain  
 ```sudo port install arm-none-eabi-gcc```
 1. Install perl and dependencies  
-```sudo port install perl perl-tk perl-term-readline-gnu```
+```sudo port install perl p5-tk p5-term-readline-gnu```
 
 ### <a name="WindowsDev"></a> Development Dependencies for Windows
 1. Download the prepackaged [MinGW Environment](https://github.com/SpiNNakerManchester/SpiNNakerManchester.github.io/releases/download/v1.0-win-dev/MinGW.zip)
