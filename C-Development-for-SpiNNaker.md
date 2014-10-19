@@ -68,6 +68,7 @@ You can now use the msys.bat to start up an environment from in which you can co
 
 ## <a name="SpinnCommon"></a> spinn_common Library Installation
 The spinn_common library will be installed into the SpiNNaker Tools installation directory, as set up above.
+
 1. Download the current version of spinn_common [as a zip]() or [as a tar.gz]().
 1. Extract the archive to the location of your choice.
 1. In the directory of the extracted archive, run ```make```.
