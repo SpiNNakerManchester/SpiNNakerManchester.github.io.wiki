@@ -79,6 +79,7 @@ The spinn_common library will be installed into the SpiNNaker Tools installation
 1. Extract the archive to the location of your choice.
 
 To run ybug:
+
 1. Go into the directory where you extracted the archive.
 1. Run ```source setup```
 1. Run ```ybug <ip-or-host>``` where ```<ip-or-host>``` is the ip address or hostname of your SpiNNaker board.
