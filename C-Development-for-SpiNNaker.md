@@ -41,7 +41,7 @@ Primarily, you will need to install a C compiler that is compatible with SpiNNak
 1. Follow the instructions for the [Linux C Compiler](#LinuxC)
 
 ### <a name="LinuxC"></a> Linux C Compiler
-1. Download [CodeSourcery GCC ARM EABI Compiler](https://spinnaker.cs.manchester.ac.uk/tiki-download_wiki_attachment.php?attId=34&page=SpiNNaker%20Workshop%20August%202013&download=y)
+1. Download [CodeSourcery GCC ARM EABI Compiler](https://github.com/SpiNNakerManchester/SpiNNakerManchester.github.io/releases/download/v1.0-lin-dev/arm-2013.05.tgz)
 1. Extract the downloaded archive to the location of your choice
 1. Add the "bin" directory within the installed location to the PATH enviroment variable in .profile in your home directory e.g. append the following:  
 ```export PATH=$PATH:<install-location>/bin```  
@@ -69,10 +69,17 @@ You can now use the msys.bat to start up an environment from in which you can co
 ## <a name="SpinnCommon"></a> spinn_common Library Installation
 The spinn_common library will be installed into the SpiNNaker Tools installation directory, as set up above.
 
-1. Download the current version of spinn_common [as a zip]() or [as a tar.gz]().
+1. Download the current version of spinn_common [as a zip](https://github.com/SpiNNakerManchester/spinn_common/archive/v1.0_alpha.zip) or [as a tar.gz](https://github.com/SpiNNakerManchester/spinn_common/archive/v1.0_alpha.zip).
 1. Extract the archive to the location of your choice.
 1. In the directory of the extracted archive, run ```make```.
 1. Run ```make install```.
 
 ## <a name="Ybug"></a> YBug Installation
-1. Download the current version of ybug [as a zip]() or [as a tar.gz]().
+1. Download the current version of ybug [as a zip](https://github.com/SpiNNakerManchester/ybug/archive/v1.33_alpha.zip) or [as a tar.gz](https://github.com/SpiNNakerManchester/ybug/archive/v1.33_alpha.zip).
+1. Extract the archive to the location of your choice.
+
+To run ybug:
+1. Go into the directory where you extracted the archive.
+1. Run ```source setup```
+1. Run ```ybug <ip-or-host>``` where ```<ip-or-host>``` is the ip address or hostname of your SpiNNaker board.
+1. Type ```help``` to get further usage instructions.
