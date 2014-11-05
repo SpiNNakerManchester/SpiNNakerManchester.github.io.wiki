@@ -264,7 +264,7 @@ You can now [configure](#Configuration) your environment.
 1. Install pyNN-SpiNNaker  
 ```pip install pyNN-SpiNNaker --pre```
 1. *Optional:* Install Visualiser (only if you also chose to install gtk)  
-```pip install Visualiser --pre```
+```pip install SpiNNaker_Visualiser --pre```
 
 You can now [configure](#Configuration) your environment.
 
