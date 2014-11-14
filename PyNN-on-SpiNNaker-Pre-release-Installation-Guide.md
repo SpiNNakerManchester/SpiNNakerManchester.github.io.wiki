@@ -145,7 +145,7 @@ The installation of virtualenv and the linking to the external libraries is plat
 * [Ubuntu Virtualenv Installation](#UbuntuVirtualenv)
 * [32-bit Fedora Virtualenv Installation](#Fedora32Virtualenv)
 * [64-bit Fedora Virtualenv Installation](#Fedora64Virtualenv)
-* [Mac OS X Virtualenv Installation](#MacOSXVirtualEnv)
+* [Mac OS X Virtualenv Installation](#MacOSXVirtualenv)
 * [Windows Virtualenv Installation](#WindowsVirtualenv)
 
 ### <a name="UbuntuVirtualenv"></a> Ubuntu Virtualenv Installation
