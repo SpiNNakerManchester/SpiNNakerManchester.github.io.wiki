@@ -53,11 +53,11 @@ Continue to the [Standard Central Installation](#Central), [User-only Installati
 ```sudo port install py27-numpy```
 1. Install pip  
 ```sudo port install py27-pip```  
-```sudo port select --set pip pip27```
+```sudo port select --set pip pip-27```
 1. *Optional:* Install gtk (only necessary for live visualisation)  
 ```sudo port install py27-pygtk```
 1. *Optional:* Install matplotlib (often used in PyNN scripts for plotting graphs)  
-```sudo apt-get install py27-matplotlib```
+```sudo port install py27-matplotlib```
 
 Continue to the [Standard Central Installation](#Central), [User-only Installation](#User) or [Virtualenv Installation](#Virtualenv) to install the remaining requirements.
 
