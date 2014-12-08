@@ -24,4 +24,15 @@ This means that the reverse_ip_tag_mulit_cast_source model expects packets being
 
 The reverseIPTagableVertex works by using a new piece of functionality supported by sark called a ReverseIptag. A reverseIPTag is a IPTAG which states that any packet coming from a given port should be sent to a given destination processor on the machine. 
 
-If we look at the parameters from reverseIPTagableVertex vertex.
+If we look at the parameters from reverseIPTagableVertex vertex:
+
+`class ReverseIpTagMultiCastSource(AbstractPartitionableVertex,`
+                                  `AbstractDataSpecableVertex,`
+                                  `AbstractReverseIPTagableVertex):`
+`....`
+    `#constructor`
+    `def __init__(self, n_neurons, host_port_number, host_ip_address,`
+                 `virtual_key, label, machine_time_step, check_key=True,`
+                 `prefix=None, prefix_type=None, tag=None, key_left_shift=0):`
+
+There are 11 parameters 
