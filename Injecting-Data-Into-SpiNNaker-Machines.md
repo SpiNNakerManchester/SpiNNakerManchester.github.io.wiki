@@ -22,6 +22,13 @@ All interfaces into and out of a SpiNNaker machine are encapsulated within a Ext
 
 This means that the reverse_ip_tag_mulit_cast_source model expects packets being sent to it to be in a EIEIOmessage format.
 
+
+## <a name="example"></a> Example Usage
+
+If you go to sPNNakerWithExternalDevices/examples/spike_injection.py you will find a synfire chain which is stimulated by spike source external to the SpiNNaker machine. The sPNNakerWithExternalDevices/examples/host_based_injector_tester.py which sends a collection of messages EIEIO which covers the entire combination of EIEIO headers. It is worth noting that no sPynnaker models handles MC packets with payloads, so it is recommended to not send packet with payloads unless you have some proxy model to handle the transition between MC with payload into a MC packet for transmissions.
+
+
+
 ## <a name="reverse"></a> ReverseIPTagableVertex
 
 The reverseIPTagableVertex works by using a new piece of functionality supported by sark called a ReverseIptag. A reverseIPTag is a IPTAG which states that any packet coming from a given port should be sent to a given destination processor on the machine. 
@@ -59,4 +66,3 @@ parameters 7 to 11 are all to program the model for the type of EIEIO messages i
 10. 
 11. 
 
-## <a name="example"></a> Example Usage
