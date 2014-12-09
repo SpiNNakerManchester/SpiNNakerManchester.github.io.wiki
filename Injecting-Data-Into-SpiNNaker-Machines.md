@@ -37,6 +37,7 @@ If we look at the parameters from reverseIPTagableVertex vertex:
                  `prefix=None, prefix_type=None, tag=None, key_left_shift=0):`
 
 There are 11 parameters here where many of them are set to default values. 
+
 1. n_neurons: The number of n_neurons that are encapsulated within this model. We'd recommend that for a basic ReverseIpTagMultiCastSource there should only be 1 neuron.
 
 2. Host_port_number: The port number which packets are going to be sent to from the external data generator. An example of this would be a spike generator that exists on the host and injects spikes to the SpiNNaker machine on port 19876.
