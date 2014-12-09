@@ -16,7 +16,7 @@ The model required to support data injection into a SpiNNaker machine is called 
 The rest of this page walks through how to use the reverse_ip_tag_mulit_cast_source model via two examples stored inside the sPNNakerWithExternalDevices/examples/ folder.
 
 ## <a name="eieio"></a> EIEIO Messages
-All interfaces into and out of a SpiNNaker machine are encapsulated within a External-Internal-Event-Input-Output (EIEIO) protocol format. A more clear definition of EIEIO protocol can be found at: [link](https://github.com/SpiNNakerManchester/SpiNNakerManchester.github.io/wiki/External-Internal-Event-Input-Output-%28EIEIO%29-Protocol). 
+All interfaces into and out of a SpiNNaker machine are encapsulated within a External-Internal-Event-Input-Output (EIEIO) protocol format. A more clear definition of EIEIO protocol can be found at: [EIEIO Protocol](https://github.com/SpiNNakerManchester/SpiNNakerManchester.github.io/wiki/External-Internal-Event-Input-Output-%28EIEIO%29-Protocol). 
 
 This means that the reverse_ip_tag_mulit_cast_source model expects packets being sent to it to be in a EIEIOmessage format.
 
@@ -35,4 +35,13 @@ If we look at the parameters from reverseIPTagableVertex vertex:
                  `virtual_key, label, machine_time_step, check_key=True,`
                  `prefix=None, prefix_type=None, tag=None, key_left_shift=0):`
 
-There are 11 parameters 
+There are 11 parameters here where many of them are set to default values. 
+1. n_neurons: The number of n_neurons that are encapsulated within this model. We'd recommend that for a basic ReverseIpTagMultiCastSource there should only be 1 neuron.
+2. Host_port_number: The port number which packets are going to be sent to from the external data generator. An example of this would be a spike generator that exists on the host and injects spikes to the SpiNNaker machine on port 19876.
+3. host_ip_address: the hostname which packets are going to be sent to from the external data generator. An example of this would be a spike generator that exists on the host and injects spikes to the SpiNNaker machine on the Ethernet connection with IP address 192.168.182.2.
+Both 2 and 3 result in a definition of a socket.
+4. virtual_key: the key that the ReverseIpTagMultiCastSource is going to use when transmitting the MC packets. This is required to be a single key, as the current tool chain does not support multiple key sets. The reason you need to define a key is that the MC packets are routed via routing entries within the SpiNNaker machine, therefore the tool chain needs to know what key your going to transmit with so that it can set up routers correctly.
+5.label: the string definition of the population. This is just a user readable id which is used in reports.
+6. machine_time_step: this is the time step of the machine. This is required to support the model knowing when to finish running.
+
+parameters 7 to 12 are all to program the model for the type of EIEIO messages it should expect to receive.
