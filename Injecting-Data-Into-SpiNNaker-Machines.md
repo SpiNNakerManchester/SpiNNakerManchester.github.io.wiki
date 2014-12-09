@@ -13,9 +13,9 @@ This page describes the information required to be able to inject data into SpiN
 The first thing that you should be aware of is that packet injection during runtime is not what we call standard PyNN functionality. Therefore the spiNNaker tool chain splits standard PyNN functionality (sPyNNaker front end module) with none standard PyNN functionality (sPyNNakerWithExternalDevices, sPyNNakerRecurrentSTDPPlugin). 
 
 All of the support for data injection into SpiNNaker exist inside the sPNNakerWithExternalDevices module. 
-The model required to support data injection into a SpiNNaker machine is called the ReverseIPTagableVertex which source code can be found at sPNNakerWithExternalDevices/spynnaker_external_devices_plugin/control_models/reverse_ip_tag_mulit_cast_source.py
+The model required to support data injection into a SpiNNaker machine is called the ReverseIPTagableVertex which source code can be found at [sPNNakerWithExternalDevices/spynnaker_external_devices_plugin/control_models/reverse_ip_tag_mulit_cast_source.py](https://github.com/SpiNNakerManchester/sPyNNakerExternalDevicesPlugin/blob/master/spynnaker_external_devices_plugin/pyNN/control_models/reverse_ip_tag_multi_cast_source.py).
 
-The rest of this page walks through how to use the reverse_ip_tag_mulit_cast_source model via two examples stored inside the sPNNakerWithExternalDevices/examples/ folder.
+The rest of this page walks through how to use the reverse_ip_tag_mulit_cast_source model via two examples stored inside the [sPNNakerWithExternalDevices/examples/](https://github.com/SpiNNakerManchester/sPyNNakerExternalDevicesPlugin/tree/master/examples) folder.
 
 ## <a name="eieio"></a> EIEIO Messages
 All interfaces into and out of a SpiNNaker machine are encapsulated within a External-Internal-Event-Input-Output (EIEIO) protocol format. A more clear definition of EIEIO protocol can be found at: [EIEIO Protocol](https://github.com/SpiNNakerManchester/SpiNNakerManchester.github.io/wiki/External-Internal-Event-Input-Output-%28EIEIO%29-Protocol). 
@@ -25,7 +25,7 @@ This means that the reverse_ip_tag_mulit_cast_source model expects packets being
 
 ## <a name="example"></a> Example Usage
 
-If you go to sPNNakerWithExternalDevices/examples/spike_injection.py you will find a synfire chain which is stimulated by spike source external to the SpiNNaker machine. The sPNNakerWithExternalDevices/examples/host_based_injector_tester.py which sends a collection of messages EIEIO which covers the entire combination of EIEIO headers. It is worth noting that no sPynnaker models handles MC packets with payloads, so it is recommended to not send packet with payloads unless you have some proxy model to handle the transition between MC with payload into a MC packet for transmissions.
+If you go to [sPNNakerWithExternalDevices/examples/spike_injection.py](https://github.com/SpiNNakerManchester/sPyNNakerExternalDevicesPlugin/blob/master/examples/spike_injection.py) you will find a synfire chain which is stimulated by spike source external to the SpiNNaker machine. The [sPNNakerWithExternalDevices/examples/host_based_injector_tester.py](https://github.com/SpiNNakerManchester/sPyNNakerExternalDevicesPlugin/blob/master/examples/host_based_injector_tester.py) which sends a collection of messages EIEIO which covers the entire combination of EIEIO headers. It is worth noting that no sPynnaker models handles MC packets with payloads, so it is recommended to not send packet with payloads unless you have some proxy model to handle the transition between MC with payload into a MC packet for transmissions.
 
 
 
