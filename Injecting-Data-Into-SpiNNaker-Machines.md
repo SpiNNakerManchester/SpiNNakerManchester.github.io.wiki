@@ -41,12 +41,11 @@ There are 11 parameters here where many of them are set to default values.
 
 2. Host_port_number: The port number which packets are going to be sent to from the external data generator. An example of this would be a spike generator that exists on the host and injects spikes to the SpiNNaker machine on port 19876.
 
-3. host_ip_address: the hostname which packets are going to be sent to from the external data generator. An example of this would be a spike generator that exists on the host and injects spikes to the SpiNNaker machine on the Ethernet connection with IP address 192.168.182.2.
-Both 2 and 3 result in a definition of a socket.
+3. host_ip_address: the hostname which packets are going to be sent to from the external data generator. An example of this would be a spike generator that exists on the host and injects spikes to the SpiNNaker machine on the Ethernet connection with IP address 192.168.182.2. Both 2 and 3 result in a definition of a socket.
 
 4. virtual_key: the key that the ReverseIpTagMultiCastSource is going to use when transmitting the MC packets. This is required to be a single key, as the current tool chain does not support multiple key sets. The reason you need to define a key is that the MC packets are routed via routing entries within the SpiNNaker machine, therefore the tool chain needs to know what key your going to transmit with so that it can set up routers correctly.
 
-5.label: the string definition of the population. This is just a user readable id which is used in reports.
+5. label: the string definition of the population. This is just a user readable id which is used in reports.
 
 6. machine_time_step: this is the time step of the machine. This is required to support the model knowing when to finish running.
 
