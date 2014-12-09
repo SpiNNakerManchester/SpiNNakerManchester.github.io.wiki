@@ -4,6 +4,7 @@ This page describes the information required to be able to inject data into SpiN
 * [Disclaimer](#disclaimer)
 * [EIEIO messages](#eieio)
 * [ReverseIPTagableVertex](#reverse)
+* [Example](#example)
 
 
 
@@ -50,4 +51,12 @@ There are 11 parameters here where many of them are set to default values.
 
 6. machine_time_step: this is the time step of the machine. This is required to support the model knowing when to finish running.
 
-parameters 7 to 12 are all to program the model for the type of EIEIO messages it should expect to receive.
+parameters 7 to 11 are all to program the model for the type of EIEIO messages it should expect to receive.
+
+7. 
+8. 
+9. 
+10. 
+11. 
+
+## <a name="example"></a> Example Usage
