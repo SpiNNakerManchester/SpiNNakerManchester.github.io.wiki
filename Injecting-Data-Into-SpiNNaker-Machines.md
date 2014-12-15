@@ -60,17 +60,17 @@ There are 11 parameters here where many of them are set to default values.
 
 1. **machine_time_step**: This is the execution time in ms which a timer tic is expected to execute in. This works in collaberation with the **time_scale_factor** which slows the system down even further. This is required to support the model knowing when to finish running.
 
-1. **timescale_factor**: This is the second parameter to control how quickly the model exeuctes on the machine, this is a multiplication factor to the machine_time_step. This means that a machine_time_step of 1000 (1ms) and a timescale_factor of 10 would result in a timer tic interupt being set off every 10 milliseconds. Even though the timer tic interupt is being set off every 10 milliseconds, the model code still operates as if it was running at 1ms time steps.
+1. **timescale_factor**: This is the second parameter to control how quickly the model exeuctes on the machine, this is a multiplication factor to the **machine_time_step**. This means that a **machine_time_step** of 1000 (1ms) and a **timescale_factor** of 10 would result in a timer tic interupt being set off every 10 milliseconds. Even though the timer tic interupt is being set off every 10 milliseconds, the model code still operates as if it was running at 1ms time steps.
 
 1. **tag**: This is the _tag_ id used by the IPTAG system used by SpiNNaker to control where packets going in and out of SpiNNaker go in relation to sockets and processors.
 
 **NOTE:** Parameters 9 to 11 are all to program the model for the type of EIEIO messages it should expect to receive.
 
-9. **check_key**: This is a boolean value which if set makes the c code check that the key being transmitted by the EIEIO message packet is valid for the routing entry it was set up for. If the key does not meet the correct key, the packet is not sent to the router to travel through the communciation fabric. This is because it is unlikely to have a routing entry and therefore will be snet to the local monitor core and dropped. 
+8. **check_key**: This is a boolean value which if set makes the c code check that the key being transmitted by the EIEIO message packet is valid for the routing entry it was set up for. If the key does not meet the correct key, the packet is not sent to the router to travel through the communciation fabric. This is because it is unlikely to have a routing entry and therefore will be snet to the local monitor core and dropped. 
 
-10. **prefix**: This a 32 bit number which is used if the EIEIO packet being injected into SpiNNaker contains 16 bit keys. This is because keys within SpiNNaker are 32 bit numbers and therefore a 16 bit key is ambiguous in how to represent it within the routing system of SpiNNaker. If the EIEIO packet does include 16 bit keys, this prefix is or-ed with the key which has been left shifted by **key_left_shift** dedetermined in parameter 11. 
+8. **prefix**: This a 32 bit number which is used if the EIEIO packet being injected into SpiNNaker contains 16 bit keys. This is because keys within SpiNNaker are 32 bit numbers and therefore a 16 bit key is ambiguous in how to represent it within the routing system of SpiNNaker. If the EIEIO packet does include 16 bit keys, this prefix is or-ed with the key which has been left shifted by **key_left_shift** dedetermined in parameter 11. 
 
-11. **key_left_shift**: This is a integer value between 0 and 11 which deduces how much to shift the key when or-ing the default prefix specificed in parameter 9.  
+8. **key_left_shift**: This is a integer value between 0 and 11 which deduces how much to shift the key when or-ing the default prefix specificed in parameter 9.  
 
 
 
