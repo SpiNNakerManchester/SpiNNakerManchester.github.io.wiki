@@ -130,7 +130,7 @@ The installation of virtualenv and the linking to the external libraries is plat
 1. Create a virtualenv; <name> in the following can be replaced by the name of your choice  
 ```virtualenv <name>```
 1. Activate the virtualenv  
-```source <name>\bin\activate```
+```source <name>/bin/activate```
 1. Link numpy to the virtualenv  
 ```ln -s /usr/lib/python2.7/dist-packages/numpy $VIRTUAL_ENV/lib/python2.7/site-packages/numpy```  
 ```ln -s /usr/lib/python2.7/dist-packages/numpy-1.8.0-py2.7.egg-info $VIRTUAL_ENV/lib/python2.7/site-packages/numpy-1.8.0-py2.7.egg-info```
@@ -152,7 +152,7 @@ You can now [configure](#Configuration) your environment.
 1. Create a virtualenv; <name> in the following can be replaced by the name of your choice  
 ```virtualenv <name>```
 1. Activate the virtualenv  
-```source <name>\bin\activate```
+```source <name>/bin/activate```
 1. Link numpy to the virtualenv  
 ```ln -s /usr/lib/python2.7/site-packages/numpy $VIRTUAL_ENV/lib/python2.7/site-packages/numpy```  
 ```ln -s /usr/lib/python2.7/site-packages/numpy-1.8.0-py2.7.egg-info $VIRTUAL_ENV/lib/python2.7/site-packages/numpy-1.8.0-py2.7.egg-info```
@@ -174,7 +174,7 @@ You can now [configure](#Configuration) your environment.
 1. Create a virtualenv; <name> in the following can be replaced by the name of your choice  
 ```virtualenv <name>```
 1. Activate the virtualenv  
-```source <name>\bin\activate```
+```source <name>/bin/activate```
 1. Link numpy to the virtualenv  
 ```ln -s /usr/lib64/python2.7/site-packages/numpy $VIRTUAL_ENV/lib/python2.7/site-packages/numpy```  
 ```ln -s /usr/lib64/python2.7/site-packages/numpy-1.8.0-py2.7.egg-info $VIRTUAL_ENV/lib/python2.7/site-packages/numpy-1.8.0-py2.7.egg-info```
@@ -196,7 +196,7 @@ You can now [configure](#Configuration) your environment.
 1. Create a virtualenv; <name> in the following can be replaced by the name of your choice  
 ```virtualenv <name>```
 1. Activate the virtualenv  
-```source <name>\bin\activate```
+```source <name>/bin/activate```
 1. Link numpy to the virtualenv  
 ```ln -s /opt/local/Library/Frameworks/Python.framework/Versions/2.7/lib/python2.7/site-packages/numpy $VIRTUAL_ENV/lib/python2.7/site-packages/numpy```  
 ```ln -s /opt/local/Library/Frameworks/Python.framework/Versions/2.7/lib/python2.7/site-packages/numpy-1.9.0-py2.7.egg-info $VIRTUAL_ENV/lib/python2.7/site-packages/numpy-1.9.0-py2.7.egg-info```
