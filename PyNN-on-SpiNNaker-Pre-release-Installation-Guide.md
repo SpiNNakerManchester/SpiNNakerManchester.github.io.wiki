@@ -21,6 +21,8 @@ This guide will detail how to install the pre-release versions of the tools requ
 ```sudo apt-get install python27```
 1. Install numpy  
 ```sudo apt-get install python-numpy```
+1. Install scipy  
+```sudo apt-get install python-scipy```
 1. Install pip  
 ```sudo apt-get install python-pip```
 1. *Optional:* Install matplotlib (often used in PyNN scripts for plotting graphs)  
@@ -33,6 +35,8 @@ Continue to the [Standard Central Installation](#Central), [User-only Installati
 ```sudo yum install python```
 1. Install numpy  
 ```sudo yum install numpy```
+1. Install scipy  
+```sudo yum install scipy```
 1. Install pip  
 ```sudo yum install python-pip```
 1. *Optional:* Install matplotlib (often used in PyNN scripts for plotting graphs)  
@@ -59,7 +63,8 @@ Continue to the [Standard Central Installation](#Central), [User-only Installati
 
 ## <a name="Windows32"></a> 32-bit Windows Requirements
 1. Download and install [Python](https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win32/python-2.7.6.msi)
-1. Download and install [numpy](https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win32/numpy-MKL-1.8.1.win32-py2.7.exe)
+1. Download and install [numpy](https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win32/numpy-MKL-1.9.1.win32-py2.7.exe)
+1. Download and install [scipy] (https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win32/scipy-0.14.1rc1.win32-py2.7.exe)
 1. Download and install [setuptools](https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win32/setuptools-5.8.win32-py2.7.exe) and [pip] (https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win32/pip-1.5.6.win32-py2.7.exe)
 1. *Optional:* Download and install matplotlib (often used in PyNN scripts for plotting graphs)
     1. Download and install 
@@ -72,7 +77,8 @@ Continue to [edit your PATH](#WindowsPath), before installing the remaining requ
 
 ## <a name="Windows64"></a> 64-bit Windows Requirements
 1. Download and install [Python](https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win64/python-2.7.6.amd64.msi)
-1. Download and install [numpy](https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win64/numpy-MKL-1.8.1.win-amd64-py2.7.exe)
+1. Download and install [numpy](https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win64/numpy-MKL-1.9.1.win-amd64-py2.7.exe)
+1. Download and install [scipy] (https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win64/scipy-0.14.1rc1.win-amd64-py2.7.exe)
 1. Download and install [setuptools](https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win64/setuptools-5.8.win-amd64-py2.7.exe) and [pip] (https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win64/pip-1.5.6.win-amd64-py2.7.exe)
 1. *Optional:* Download and install matplotlib (often used in PyNN scripts for plotting graphs)
     1. Download and install
@@ -134,13 +140,16 @@ The installation of virtualenv and the linking to the external libraries is plat
 1. Activate the virtualenv  
 ```source <name>/bin/activate```
 1. Link numpy to the virtualenv  
-```ln -s /usr/lib/python2.7/dist-packages/numpy $VIRTUAL_ENV/lib/python2.7/site-packages/numpy```  
-```ln -s /usr/lib/python2.7/dist-packages/numpy-1.8.0-py2.7.egg-info $VIRTUAL_ENV/lib/python2.7/site-packages/numpy-1.8.0-py2.7.egg-info```
+```ln -s /usr/lib/python2.7/dist-packages/numpy $VIRTUAL_ENV/lib/python2.7/site-packages/```  
+```ln -s /usr/lib/python2.7/dist-packages/numpy-*-py2.7.egg-info $VIRTUAL_ENV/lib/python2.7/site-packages/```
+1. Link scipy to the virtualenv
+```ln -s /usr/lib/python2.7/dist-packages/scipy $VIRTUAL_ENV/lib/python2.7/dist-packages/```  
+```ln -s /usr/lib/python2.7/dist-packages/scipy-*.egg-info $VIRTUAL_ENV/lib/python2.7/site-packages/```
 1. *Optional:* link matplotlib to the virtualenv and install dependencies (only if you chose to install matplotlib)  
 ```pip install python-dateutil```  
 ```pip install pyparsing```  
 ```pip install six```  
-```ln -s /usr/lib/python2.7/dist-packages/matplotlib $VIRTUAL_ENV/lib/python2.7/site-packages/matplotlib```
+```ln -s /usr/lib/pymodules/python2.7/matplotlib $VIRTUAL_ENV/lib/python2.7/site-packages/matplotlib```
 1. Install sPyNNaker  
 ```pip install sPyNNaker --pre```
 1. Install pyNN-SpiNNaker  
@@ -156,8 +165,11 @@ You can now [configure](#Configuration) your environment.
 1. Activate the virtualenv  
 ```source <name>/bin/activate```
 1. Link numpy to the virtualenv  
-```ln -s /usr/lib/python2.7/site-packages/numpy $VIRTUAL_ENV/lib/python2.7/site-packages/numpy```  
-```ln -s /usr/lib/python2.7/site-packages/numpy-1.8.0-py2.7.egg-info $VIRTUAL_ENV/lib/python2.7/site-packages/numpy-1.8.0-py2.7.egg-info```
+```ln -s /usr/lib/python2.7/site-packages/numpy $VIRTUAL_ENV/lib/python2.7/site-packages/```  
+```ln -s /usr/lib/python2.7/site-packages/numpy-*-py2.7.egg-info $VIRTUAL_ENV/lib/python2.7/site-packages/```
+1. Link scipy to the virtualenv
+```ln -s /usr/lib/python2.7/site-packages/scipy $VIRTUAL_ENV/lib/python2.7/site-packages/```  
+```ln -s /usr/lib/python2.7/site-packages/scipy-*-py2.7.egg-info $VIRTUAL_ENV/lib/python2.7/site-packages/```
 1. *Optional:* link matplotlib to the virtualenv and install dependencies (only if you chose to install matplotlib)  
 ```pip install python-dateutil```  
 ```pip install pyparsing```  
@@ -178,8 +190,11 @@ You can now [configure](#Configuration) your environment.
 1. Activate the virtualenv  
 ```source <name>/bin/activate```
 1. Link numpy to the virtualenv  
-```ln -s /usr/lib64/python2.7/site-packages/numpy $VIRTUAL_ENV/lib/python2.7/site-packages/numpy```  
-```ln -s /usr/lib64/python2.7/site-packages/numpy-1.8.0-py2.7.egg-info $VIRTUAL_ENV/lib/python2.7/site-packages/numpy-1.8.0-py2.7.egg-info```
+```ln -s /usr/lib64/python2.7/site-packages/numpy $VIRTUAL_ENV/lib/python2.7/site-packages/```  
+```ln -s /usr/lib64/python2.7/site-packages/numpy-*-py2.7.egg-info $VIRTUAL_ENV/lib/python2.7/site-packages/```
+1. Link scipy to the virtualenv
+```ln -s /usr/lib64/python2.7/site-packages/scipy $VIRTUAL_ENV/lib/python2.7/site-packages/```  
+```ln -s /usr/lib64/python2.7/site-packages/scipy-*-py2.7.egg-info $VIRTUAL_ENV/lib/python2.7/site-packages/```
 1. *Optional:* link matplotlib to the virtualenv and install dependencies (only if you chose to install matplotlib)  
 ```pip install python-dateutil```  
 ```pip install pyparsing```  
@@ -200,8 +215,8 @@ You can now [configure](#Configuration) your environment.
 1. Activate the virtualenv  
 ```source <name>/bin/activate```
 1. Link numpy to the virtualenv  
-```ln -s /opt/local/Library/Frameworks/Python.framework/Versions/2.7/lib/python2.7/site-packages/numpy $VIRTUAL_ENV/lib/python2.7/site-packages/numpy```  
-```ln -s /opt/local/Library/Frameworks/Python.framework/Versions/2.7/lib/python2.7/site-packages/numpy-1.9.1-py2.7.egg-info $VIRTUAL_ENV/lib/python2.7/site-packages/numpy-1.9.1-py2.7.egg-info```
+```ln -s /opt/local/Library/Frameworks/Python.framework/Versions/2.7/lib/python2.7/site-packages/numpy $VIRTUAL_ENV/lib/python2.7/site-packages/```  
+```ln -s /opt/local/Library/Frameworks/Python.framework/Versions/2.7/lib/python2.7/site-packages/numpy-*-py2.7.egg-info $VIRTUAL_ENV/lib/python2.7/site-packages/```
 1. *Optional:* link matplotlib to the virtualenv and install dependencies (only if you chose to install matplotlib)  
 ```pip install python-dateutil```  
 ```pip install pyparsing```  
@@ -225,7 +240,10 @@ You can now [configure](#Configuration) your environment.
 ```<name>\Scripts\activate.bat ```
 1. Link numpy to the virtualenv  
 ```mklink /D %VIRTUAL_ENV%\Lib\site-packages\numpy C:\Python27\Lib\site-packages\numpy```  
-```mklink %VIRTUAL_ENV%\Lib\site-packages\numpy-1.8.0-py2.7.egg-info C:\Python27\site-packages\numpy-1.8.0-py2.7.egg-info```
+```mklink %VIRTUAL_ENV%\Lib\site-packages\numpy-1.9.1-py2.7.egg-info C:\Python27\site-packages\numpy-1.9.1-py2.7.egg-info```
+1. Link scipy to the virtualenv  
+```mklink /D %VIRTUAL_ENV%\Lib\site-packages\scipy C:\Python27\Lib\site-packages\scipy```  
+```mklink %VIRTUAL_ENV%\Lib\site-packages\scipy-0.14.1rc1-py2.7.egg-info C:\Python27\site-packages\scipy-0.14.1rc1-py2.7.egg-info```
 1. *Optional:* link matplotlib to the virtualenv and install dependencies (only if you chose to install matplotlib)  
 ```pip install python-dateutil```  
 ```pip install pyparsing```  
