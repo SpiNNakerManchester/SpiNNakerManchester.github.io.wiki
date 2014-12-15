@@ -40,29 +40,36 @@ If we look at the parameters from reverseIPTagableVertex vertex:
                                   `AbstractReverseIPTagableVertex):`
 `....`
     `#constructor`
-    `def __init__(self, n_neurons, host_port_number, host_ip_address,`
-                 `virtual_key, label, machine_time_step, check_key=True,`
-                 `prefix=None, prefix_type=None, tag=None, key_left_shift=0):`
+    `def __init__(self, n_neurons, host_port_number, host_ip_address, 
+                 virtual_key, label, machine_time_step, tag=None, 
+                 check_key=True, prefix=None, timescale_factor=None,
+                 key_left_shift=0):`
 
 There are 11 parameters here where many of them are set to default values. 
 
-1. n_neurons: The number of n_neurons that are encapsulated within this model. We'd recommend that for a basic ReverseIpTagMultiCastSource there should only be 1 neuron.
+1. **n_neurons**: The number of n_neurons that are encapsulated within this model. We'd recommend that for a basic ReverseIpTagMultiCastSource there should only be 1 neuron.
 
-2. Host_port_number: The port number which packets are going to be sent to from the external data generator. An example of this would be a spike generator that exists on the host and injects spikes to the SpiNNaker machine on port 19876.
+2. **Host_port_number**: The port number which packets are going to be sent to from the external data generator. An example of this would be a spike generator that exists on the host and injects spikes to the SpiNNaker machine on port 19876.
 
-3. host_ip_address: the hostname which packets are going to be sent to from the external data generator. An example of this would be a spike generator that exists on the host and injects spikes to the SpiNNaker machine on the Ethernet connection with IP address 192.168.182.2. Both 2 and 3 result in a definition of a socket.
+3. **host_ip_address**: the hostname which packets are going to be sent to from the external data generator. An example of this would be a spike generator that exists on the host and injects spikes to the SpiNNaker machine on the Ethernet connection with IP address 192.168.182.2. Both 2 and 3 result in a definition of a socket.
 
-4. virtual_key: the key that the ReverseIpTagMultiCastSource is going to use when transmitting the MC packets. This is required to be a single key, as the current tool chain does not support multiple key sets. The reason you need to define a key is that the MC packets are routed via routing entries within the SpiNNaker machine, therefore the tool chain needs to know what key your going to transmit with so that it can set up routers correctly.
+4. **virtual_key**: the key that the ReverseIpTagMultiCastSource is going to use when transmitting the MC packets. This is required to be a single key, as the current tool chain does not support multiple key sets. The reason you need to define a key is that the MC packets are routed via routing entries within the SpiNNaker machine, therefore the tool chain needs to know what key your going to transmit with so that it can set up routers correctly.
 
-5. label: the string definition of the population. This is just a user readable id which is used in reports.
+5. **label**: the string definition of the population. This is just a user readable id which is used in reports.
 
-6. machine_time_step: this is the time step of the machine. This is required to support the model knowing when to finish running.
+6. **machine_time_step**: this is the time step of the machine. This is required to support the model knowing when to finish running.
 
 parameters 7 to 11 are all to program the model for the type of EIEIO messages it should expect to receive.
 
-7. 
-8. 
-9. 
-10. 
-11. 
+7. **tag**: this is the tag id used by the IPTAG system used by SpiNNaker to control where packets going in and out of SpiNNaker go in relation to sockets and processors.
+
+8. **check_key**: this is a boolean value which if set makes the c code check that the key being transmitted by the EIEIO message packet is valid for the routing entry it was set up for. If the key does not meet the correct key, the packet is not sent to the router to travel through the communciation fabric. This is because it is unlikely to have a routing entry and therefore will be snet to the local monitor core and dropped. 
+
+9. **prefix**: 
+
+10. **timescale_factor**: 
+
+11. key_left_shift: 
+
+
 
