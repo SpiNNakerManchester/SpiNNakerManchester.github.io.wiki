@@ -47,6 +47,8 @@ Continue to the [Standard Central Installation](#Central), [User-only Installati
 ```sudo port select --set python python27```
 1. Install numpy  
 ```sudo port install py27-numpy```
+1. Install scipy  
+```sudo port install py27-scipy```
 1. Install pip  
 ```sudo port install py27-pip```  
 ```sudo port select --set pip pip27```
