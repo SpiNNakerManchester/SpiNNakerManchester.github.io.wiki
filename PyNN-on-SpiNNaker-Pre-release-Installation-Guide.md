@@ -199,7 +199,7 @@ You can now [configure](#Configuration) your environment.
 ```source <name>/bin/activate```
 1. Link numpy to the virtualenv  
 ```ln -s /opt/local/Library/Frameworks/Python.framework/Versions/2.7/lib/python2.7/site-packages/numpy $VIRTUAL_ENV/lib/python2.7/site-packages/numpy```  
-```ln -s /opt/local/Library/Frameworks/Python.framework/Versions/2.7/lib/python2.7/site-packages/numpy-1.9.0-py2.7.egg-info $VIRTUAL_ENV/lib/python2.7/site-packages/numpy-1.9.0-py2.7.egg-info```
+```ln -s /opt/local/Library/Frameworks/Python.framework/Versions/2.7/lib/python2.7/site-packages/numpy-1.9.1-py2.7.egg-info $VIRTUAL_ENV/lib/python2.7/site-packages/numpy-1.9.1-py2.7.egg-info```
 1. *Optional:* link matplotlib to the virtualenv and install dependencies (only if you chose to install matplotlib)  
 ```pip install python-dateutil```  
 ```pip install pyparsing```  
