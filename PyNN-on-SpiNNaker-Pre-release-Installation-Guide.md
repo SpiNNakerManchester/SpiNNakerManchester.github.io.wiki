@@ -17,46 +17,46 @@ This guide will detail how to install the pre-release versions of the tools requ
 * [Running some examples](#Examples)
 
 ## <a name="Ubuntu"></a> Ubuntu Linux Requirements
-1. Install Python  
+1. Install Python
 ```sudo apt-get install python27```
-1. Install numpy  
+1. Install numpy
 ```sudo apt-get install python-numpy```
-1. Install scipy  
+1. Install scipy
 ```sudo apt-get install python-scipy```
-1. Install pip  
+1. Install pip
 ```sudo apt-get install python-pip```
-1. *Optional:* Install matplotlib (often used in PyNN scripts for plotting graphs)  
+1. *Optional:* Install matplotlib (often used in PyNN scripts for plotting graphs)
 ```sudo apt-get install python-matplotlib```
 
 Continue to the [Standard Central Installation](#Central), [User-only Installation](#User) or [Virtualenv Installation](#Virtualenv) to install the remaining requirements.
 
 ## <a name="Fedora"></a> Fedora Linux Requirements
-1. Install Python  
+1. Install Python
 ```sudo yum install python```
-1. Install numpy  
+1. Install numpy
 ```sudo yum install numpy```
-1. Install scipy  
+1. Install scipy
 ```sudo yum install scipy```
-1. Install pip  
+1. Install pip
 ```sudo yum install python-pip```
-1. *Optional:* Install matplotlib (often used in PyNN scripts for plotting graphs)  
+1. *Optional:* Install matplotlib (often used in PyNN scripts for plotting graphs)
 ```sudo yum install python-matplotlib```
 
 Continue to the [Standard Central Installation](#Central), [User-only Installation](#User) or [Virtualenv Installation](#Virtualenv) to install the remaining requirements.
 
 ## <a name="MacOSX"></a> Mac OS X Requirements
 1. Download and install <a href="https://www.macports.org/install.php" target="_blank">MacPorts</a>
-1. Install python  
-```sudo port install python27```  
+1. Install python
+```sudo port install python27```
 ```sudo port select --set python python27```
-1. Install numpy  
+1. Install numpy
 ```sudo port install py27-numpy```
-1. Install scipy  
+1. Install scipy
 ```sudo port install py27-scipy```
-1. Install pip  
-```sudo port install py27-pip```  
+1. Install pip
+```sudo port install py27-pip```
 ```sudo port select --set pip pip27```
-1. *Optional:* Install matplotlib (often used in PyNN scripts for plotting graphs)  
+1. *Optional:* Install matplotlib (often used in PyNN scripts for plotting graphs)
 ```sudo port install py27-matplotlib```
 
 Continue to the [Standard Central Installation](#Central), [User-only Installation](#User) or [Virtualenv Installation](#Virtualenv) to install the remaining requirements.
@@ -67,10 +67,10 @@ Continue to the [Standard Central Installation](#Central), [User-only Installati
 1. Download and install [scipy] (https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win32/scipy-0.14.1rc1.win32-py2.7.exe)
 1. Download and install [setuptools](https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win32/setuptools-5.8.win32-py2.7.exe) and [pip] (https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win32/pip-1.5.6.win32-py2.7.exe)
 1. *Optional:* Download and install matplotlib (often used in PyNN scripts for plotting graphs)
-    1. Download and install 
-[dateutil](https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win32/python-dateutil-2.2.win32-py2.7.exe), 
-[pyparsing](https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win32/pyparsing-2.0.2.win32-py2.7.exe), 
-[six](https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win32/six-1.6.1.win32-py2.7.exe) and 
+    1. Download and install
+[dateutil](https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win32/python-dateutil-2.2.win32-py2.7.exe),
+[pyparsing](https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win32/pyparsing-2.0.2.win32-py2.7.exe),
+[six](https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win32/six-1.6.1.win32-py2.7.exe) and
 [matplotlib](https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win32/matplotlib-1.3.1.win32-py2.7.exe)
 
 Continue to [edit your PATH](#WindowsPath), before installing the remaining requirements.
@@ -82,9 +82,9 @@ Continue to [edit your PATH](#WindowsPath), before installing the remaining requ
 1. Download and install [setuptools](https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win64/setuptools-5.8.win-amd64-py2.7.exe) and [pip] (https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win64/pip-1.5.6.win-amd64-py2.7.exe)
 1. *Optional:* Download and install matplotlib (often used in PyNN scripts for plotting graphs)
     1. Download and install
-[dateutil](https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win64/python-dateutil-2.2.win-amd64-py2.7.exe), 
-[pyparsing](https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win64/pyparsing-2.0.2.win-amd64-py2.7.exe), 
-[six](https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win64/six-1.6.1.win-amd64-py2.7.exe) and 
+[dateutil](https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win64/python-dateutil-2.2.win-amd64-py2.7.exe),
+[pyparsing](https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win64/pyparsing-2.0.2.win-amd64-py2.7.exe),
+[six](https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win64/six-1.6.1.win-amd64-py2.7.exe) and
 [matplotlib](https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win64/matplotlib-1.3.1.win-amd64-py2.7.exe)
 
 Continue to [edit your PATH](#WindowsPath), before installing the remaining requirements.
@@ -97,7 +97,7 @@ Continue to [edit your PATH](#WindowsPath), before installing the remaining requ
     1. Select "Environment Variables"
     1. Select the "Path" in the "System Variables" box at the bottom
     1. Click on "Edit"
-    1. Add the new directory by putting it before the existing string, followed by a single semi-colon; if you installed the dependencies to the default/recommended locations, prepend Path with:   
+    1. Add the new directory by putting it before the existing string, followed by a single semi-colon; if you installed the dependencies to the default/recommended locations, prepend Path with:
 ```C:\Python27;C:\Python27\Scripts;C:\gtk\bin; ```
 
 Continue to the [Standard Central Installation](#Central), [User-only Installation](#User) or [Virtualenv Installation](#Virtualenv) to install the remaining requirements.
@@ -105,9 +105,9 @@ Continue to the [Standard Central Installation](#Central), [User-only Installati
 ## <a name="Central"></a> Standard Central Installation
 These instructions will install the required packages in a central location.  If you are installing on Linux, you must have root access to do this (or prepend each command with ```sudo ```), and Windows users should run these commands from a command prompt run as Administrator (right-click the shortcut for the command prompt and select "Run as administrator").
 
-1. Install sPyNNaker  
+1. Install sPyNNaker
 ```pip install sPyNNaker --pre```
-1. Install pyNN-SpiNNaker  
+1. Install pyNN-SpiNNaker
 ```pip install pyNN-SpiNNaker --pre```
 
 You can now [configure](#Configuration) your environment.
@@ -115,9 +115,9 @@ You can now [configure](#Configuration) your environment.
 ## <a name="User"></a> User-only Installation
 These instructions will install the required packages only for the current user (in your home directory).  This can avoid issues where you don't have root access to the machine you are installing on, or on a shared machine where the dependencies might otherwise conflict with those of other users.
 
-1. Install sPyNNaker  
+1. Install sPyNNaker
 ```pip install sPyNNaker --user --pre```
-1. Install pyNN-SpiNNaker  
+1. Install pyNN-SpiNNaker
 ```pip install pyNN-SpiNNaker --user --pre```
 
 You can now [configure](#Configuration) your environment.
@@ -133,137 +133,142 @@ The installation of virtualenv and the linking to the external libraries is plat
 * [Windows Virtualenv Installation](#WindowsVirtualenv)
 
 ### <a name="UbuntuVirtualenv"></a> Ubuntu Virtualenv Installation
-1. Install virtualenv 
+1. Install virtualenv
 ```sudo pip install virtualenv```
-1. Create a virtualenv; <name> in the following can be replaced by the name of your choice  
+1. Create a virtualenv; <name> in the following can be replaced by the name of your choice
 ```virtualenv <name>```
-1. Activate the virtualenv  
+1. Activate the virtualenv
 ```source <name>/bin/activate```
-1. Link numpy to the virtualenv  
-```ln -s /usr/lib/python2.7/dist-packages/numpy $VIRTUAL_ENV/lib/python2.7/site-packages/```  
+1. Link numpy to the virtualenv
+```ln -s /usr/lib/python2.7/dist-packages/numpy $VIRTUAL_ENV/lib/python2.7/site-packages/```
 ```ln -s /usr/lib/python2.7/dist-packages/numpy-*.egg-info $VIRTUAL_ENV/lib/python2.7/site-packages/```
-1. Link scipy to the virtualenv  
-```ln -s /usr/lib/python2.7/dist-packages/scipy $VIRTUAL_ENV/lib/python2.7/site-packages/```  
+1. Link scipy to the virtualenv
+```ln -s /usr/lib/python2.7/dist-packages/scipy $VIRTUAL_ENV/lib/python2.7/site-packages/```
 ```ln -s /usr/lib/python2.7/dist-packages/scipy-*.egg-info $VIRTUAL_ENV/lib/python2.7/site-packages/```
-1. *Optional:* link matplotlib to the virtualenv and install dependencies (only if you chose to install matplotlib)  
-```pip install python-dateutil```  
-```pip install pyparsing```  
-```pip install six```  
-```ln -s /usr/lib/pymodules/python2.7/matplotlib $VIRTUAL_ENV/lib/python2.7/site-packages/matplotlib```
-1. Install sPyNNaker  
+1. *Optional:* link matplotlib to the virtualenv and install dependencies (only if you chose to install matplotlib)
+```pip install python-dateutil```
+```pip install pyparsing```
+```pip install six```
+```ln -s /usr/lib/pymodules/python2.7/matplotlib $VIRTUAL_ENV/lib/python2.7/site-packages/```
+```ln -s /usr/lib/pymodules/python2.7/pylab.py $VIRTUAL_ENV/lib/python2.7/site-packages/```
+1. Install sPyNNaker
 ```pip install sPyNNaker --pre```
-1. Install pyNN-SpiNNaker  
+1. Install pyNN-SpiNNaker
 ```pip install pyNN-SpiNNaker --pre```
 
 You can now [configure](#Configuration) your environment.
 
 ### <a name="Fedora32Virtualenv"></a> 32-bit Fedora Virtualenv Installation
-1. Install virtualenv 
+1. Install virtualenv
 ```sudo pip install virtualenv```
-1. Create a virtualenv; <name> in the following can be replaced by the name of your choice  
+1. Create a virtualenv; <name> in the following can be replaced by the name of your choice
 ```virtualenv <name>```
-1. Activate the virtualenv  
+1. Activate the virtualenv
 ```source <name>/bin/activate```
-1. Link numpy to the virtualenv  
-```ln -s /usr/lib/python2.7/site-packages/numpy $VIRTUAL_ENV/lib/python2.7/site-packages/```  
+1. Link numpy to the virtualenv
+```ln -s /usr/lib/python2.7/site-packages/numpy $VIRTUAL_ENV/lib/python2.7/site-packages/```
 ```ln -s /usr/lib/python2.7/site-packages/numpy-*.egg-info $VIRTUAL_ENV/lib/python2.7/site-packages/```
-1. Link scipy to the virtualenv  
-```ln -s /usr/lib/python2.7/site-packages/scipy $VIRTUAL_ENV/lib/python2.7/site-packages/```  
+1. Link scipy to the virtualenv
+```ln -s /usr/lib/python2.7/site-packages/scipy $VIRTUAL_ENV/lib/python2.7/site-packages/```
 ```ln -s /usr/lib/python2.7/site-packages/scipy-*.egg-info $VIRTUAL_ENV/lib/python2.7/site-packages/```
-1. *Optional:* link matplotlib to the virtualenv and install dependencies (only if you chose to install matplotlib)  
-```pip install python-dateutil```  
-```pip install pyparsing```  
-```pip install six```  
-```ln -s /usr/lib/python2.7/site-packages/matplotlib $VIRTUAL_ENV/lib/python2.7/site-packages/matplotlib```
-1. Install sPyNNaker  
+1. *Optional:* link matplotlib to the virtualenv and install dependencies (only if you chose to install matplotlib)
+```pip install python-dateutil```
+```pip install pyparsing```
+```pip install six```
+```ln -s /usr/lib/python2.7/site-packages/matplotlib $VIRTUAL_ENV/lib/python2.7/site-packages/```
+```ln -s /usr/lib/python2.7/site-packages/pylab.py $VIRTUAL_ENV/lib/python2.7/site-packages/```
+1. Install sPyNNaker
 ```pip install sPyNNaker --pre```
-1. Install pyNN-SpiNNaker  
+1. Install pyNN-SpiNNaker
 ```pip install pyNN-SpiNNaker --pre```
 
 You can now [configure](#Configuration) your environment.
 
 ### <a name="Fedora64Virtualenv"></a> 64-bit Fedora Virtualenv Installation
-1. Install virtualenv 
+1. Install virtualenv
 ```sudo pip install virtualenv```
-1. Create a virtualenv; <name> in the following can be replaced by the name of your choice  
+1. Create a virtualenv; <name> in the following can be replaced by the name of your choice
 ```virtualenv <name>```
-1. Activate the virtualenv  
+1. Activate the virtualenv
 ```source <name>/bin/activate```
-1. Link numpy to the virtualenv  
-```ln -s /usr/lib64/python2.7/site-packages/numpy $VIRTUAL_ENV/lib/python2.7/site-packages/```  
+1. Link numpy to the virtualenv
+```ln -s /usr/lib64/python2.7/site-packages/numpy $VIRTUAL_ENV/lib/python2.7/site-packages/```
 ```ln -s /usr/lib64/python2.7/site-packages/numpy-*-py2.7.egg-info $VIRTUAL_ENV/lib/python2.7/site-packages/```
-1. Link scipy to the virtualenv  
-```ln -s /usr/lib64/python2.7/site-packages/scipy $VIRTUAL_ENV/lib/python2.7/site-packages/```  
+1. Link scipy to the virtualenv
+```ln -s /usr/lib64/python2.7/site-packages/scipy $VIRTUAL_ENV/lib/python2.7/site-packages/```
 ```ln -s /usr/lib64/python2.7/site-packages/scipy-*-py2.7.egg-info $VIRTUAL_ENV/lib/python2.7/site-packages/```
-1. *Optional:* link matplotlib to the virtualenv and install dependencies (only if you chose to install matplotlib)  
-```pip install python-dateutil```  
-```pip install pyparsing```  
-```pip install six```  
-```ln -s /usr/lib64/python2.7/site-packages/matplotlib $VIRTUAL_ENV/lib/python2.7/site-packages/matplotlib```
-1. Install sPyNNaker  
+1. *Optional:* link matplotlib to the virtualenv and install dependencies (only if you chose to install matplotlib)
+```pip install python-dateutil```
+```pip install pyparsing```
+```pip install six```
+```ln -s /usr/lib64/python2.7/site-packages/matplotlib $VIRTUAL_ENV/lib/python2.7/site-packages/```
+```ln -s /usr/lib64/python2.7/site-packages/pylab.py $VIRTUAL_ENV/lib/python2.7/site-packages/```
+1. Install sPyNNaker
 ```pip install sPyNNaker --pre```
-1. Install pyNN-SpiNNaker  
+1. Install pyNN-SpiNNaker
 ```pip install pyNN-SpiNNaker --pre```
 
 You can now [configure](#Configuration) your environment.
 
 ### <a name="MacOSXVirtualenv"></a> Mac OS X Virtualenv Installation
-1. Install virtualenv 
+1. Install virtualenv
 ```sudo pip install virtualenv```
-1. Create a virtualenv; <name> in the following can be replaced by the name of your choice  
+1. Create a virtualenv; <name> in the following can be replaced by the name of your choice
 ```virtualenv <name>```
-1. Activate the virtualenv  
+1. Activate the virtualenv
 ```source <name>/bin/activate```
-1. Link numpy to the virtualenv  
-```ln -s /opt/local/Library/Frameworks/Python.framework/Versions/2.7/lib/python2.7/site-packages/numpy $VIRTUAL_ENV/lib/python2.7/site-packages/```  
+1. Link numpy to the virtualenv
+```ln -s /opt/local/Library/Frameworks/Python.framework/Versions/2.7/lib/python2.7/site-packages/numpy $VIRTUAL_ENV/lib/python2.7/site-packages/```
 ```ln -s /opt/local/Library/Frameworks/Python.framework/Versions/2.7/lib/python2.7/site-packages/numpy-*.egg-info $VIRTUAL_ENV/lib/python2.7/site-packages/```
-1. Link scipy to the virtualenv  
-```ln -s /opt/local/Library/Frameworks/Python.framework/Versions/2.7/lib/python2.7/site-packages/scipy $VIRTUAL_ENV/lib/python2.7/site-packages/```  
+1. Link scipy to the virtualenv
+```ln -s /opt/local/Library/Frameworks/Python.framework/Versions/2.7/lib/python2.7/site-packages/scipy $VIRTUAL_ENV/lib/python2.7/site-packages/```
 ```ln -s /opt/local/Library/Frameworks/Python.framework/Versions/2.7/lib/python2.7/site-packages/scipy-*.egg-info $VIRTUAL_ENV/lib/python2.7/site-packages/```
-1. *Optional:* link matplotlib to the virtualenv and install dependencies (only if you chose to install matplotlib)  
-```pip install python-dateutil```  
-```pip install pyparsing```  
-```pip install six```  
-```ln -s /opt/local/Library/Frameworks/Python.framework/Versions/2.7/lib/python2.7/site-packages/matplotlib $VIRTUAL_ENV/lib/python2.7/site-packages/matplotlib```
-1. Install sPyNNaker  
+1. *Optional:* link matplotlib to the virtualenv and install dependencies (only if you chose to install matplotlib)
+```pip install python-dateutil```
+```pip install pyparsing```
+```pip install six```
+```ln -s /opt/local/Library/Frameworks/Python.framework/Versions/2.7/lib/python2.7/site-packages/matplotlib $VIRTUAL_ENV/lib/python2.7/site-packages/```
+```ln -s /opt/local/Library/Frameworks/Python.framework/Versions/2.7/lib/python2.7/site-packages/pylab.py $VIRTUAL_ENV/lib/python2.7/site-packages/```
+1. Install sPyNNaker
 ```pip install sPyNNaker --pre```
-1. Install pyNN-SpiNNaker  
+1. Install pyNN-SpiNNaker
 ```pip install pyNN-SpiNNaker --pre```
 
 You can now [configure](#Configuration) your environment.
 
 ### <a name="WindowsVirtualenv"></a> Windows Virtualenv Installation
-1. Open a console as administrator and cd to your home directory  
+1. Open a console as administrator and cd to your home directory
 ```cd %HOMEPATH%```
-1. Install virtualenv  
+1. Install virtualenv
 ```pip install virtualenv```
-1. Create a virtualenv; <name> in the following can be replaced by the name of your choice  
+1. Create a virtualenv; <name> in the following can be replaced by the name of your choice
 ```virtualenv <name>```
-1. Activate the virtualenv  
+1. Activate the virtualenv
 ```<name>\Scripts\activate.bat ```
-1. Link numpy to the virtualenv  
-```mklink /D %VIRTUAL_ENV%\Lib\site-packages\numpy C:\Python27\Lib\site-packages\numpy```  
+1. Link numpy to the virtualenv
+```mklink /D %VIRTUAL_ENV%\Lib\site-packages\numpy C:\Python27\Lib\site-packages\numpy```
 ```mklink %VIRTUAL_ENV%\Lib\site-packages\numpy-1.9.1-py2.7.egg-info C:\Python27\site-packages\numpy-1.9.1-py2.7.egg-info```
-1. Link scipy to the virtualenv  
-```mklink /D %VIRTUAL_ENV%\Lib\site-packages\scipy C:\Python27\Lib\site-packages\scipy```  
+1. Link scipy to the virtualenv
+```mklink /D %VIRTUAL_ENV%\Lib\site-packages\scipy C:\Python27\Lib\site-packages\scipy```
 ```mklink %VIRTUAL_ENV%\Lib\site-packages\scipy-0.14.1rc1-py2.7.egg-info C:\Python27\site-packages\scipy-0.14.1rc1-py2.7.egg-info```
-1. *Optional:* link matplotlib to the virtualenv and install dependencies (only if you chose to install matplotlib)  
-```pip install python-dateutil```  
-```pip install pyparsing```  
-```pip install six```  
-```mklink /D %VIRTUAL_ENV%\Lib\site-packages\matplotlib C:\Python27\Lib\site-packages\matplotlib```  
-1. Install sPyNNaker  
+1. *Optional:* link matplotlib to the virtualenv and install dependencies (only if you chose to install matplotlib)
+```pip install python-dateutil```
+```pip install pyparsing```
+```pip install six```
+```mklink /D %VIRTUAL_ENV%\Lib\site-packages\matplotlib C:\Python27\Lib\site-packages\matplotlib```
+```mklink %VIRTUAL_ENV%\Lib\site-packages\pylab.py C:\Python27\Lib\site-packages\pylab.py```
+1. Install sPyNNaker
 ```pip install sPyNNaker --pre```
-1. Install pyNN-SpiNNaker  
+1. Install pyNN-SpiNNaker
 ```pip install pyNN-SpiNNaker --pre```
 
 You can now [configure](#Configuration) your environment.
 
 ## <a name="Configuration"></a> Configuration
-When SpyNNaker is first called, if a configuration file is not found, it will create one in your home directory and exit.  It is possible to ask SpyNNaker to do this before you run your first simulation as follows:  
+When SpyNNaker is first called, if a configuration file is not found, it will create one in your home directory and exit.  It is possible to ask SpyNNaker to do this before you run your first simulation as follows:
 ```python -c "import pyNN.spiNNaker"```
 
-Note that if you have previously installed a version of the spiNNaker software, you may already have a file called ".pacman.cfg" in your home directory.  In this case, SpyNNaker will attempt to use this file for its paramters.  If you don't have this file, a new file called ".spynnaker.cfg" will be created in your home directory.  You must edit this file to ensure that SpyNNaker can access your SpiNNaker machine.  Upon opening this file, the part to alter will look like the following:  
+Note that if you have previously installed a version of the spiNNaker software, you may already have a file called ".pacman.cfg" in your home directory.  In this case, SpyNNaker will attempt to use this file for its paramters.  If you don't have this file, a new file called ".spynnaker.cfg" will be created in your home directory.  You must edit this file to ensure that SpyNNaker can access your SpiNNaker machine.  Upon opening this file, the part to alter will look like the following:
 ```
 [Machine]
 machineName = None
@@ -275,9 +280,9 @@ Within the file, you should set ```machineName``` to the IP address or hostname 
 1. Download the examples from [here](https://github.com/SpiNNakerManchester/PyNNExamples/archive/2014.12-rc-01.zip) (zip) or [here](https://github.com/SpiNNakerManchester/PyNNExamples/archive/2014.12-rc-01.tar.gz) (tar.gz)
 1. Extract the archive
 1. Go to the "examples" folder
-1. Run:  
+1. Run:
 ```python va_benchmark.py```
 1. You will see the system go through a series of processes from partitioning, to placement, to routing and finally to loading and running.
-1. Once the example has finished, you should see a graph, that will look something like this:  
+1. Once the example has finished, you should see a graph, that will look something like this:
 ![VABenchmarkSpikes](va_benchmark.png)
 If you get the output above, you have successfully installed your system.
