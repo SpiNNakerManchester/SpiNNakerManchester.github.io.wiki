@@ -23,8 +23,6 @@ This guide will detail how to install the pre-release versions of the tools requ
 ```sudo apt-get install python-numpy```
 1. Install pip  
 ```sudo apt-get install python-pip```
-1. *Optional:* Install gtk (only necessary for live visualisation)  
-```sudo apt-get install python-gtk2```
 1. *Optional:* Install matplotlib (often used in PyNN scripts for plotting graphs)  
 ```sudo apt-get install python-matplotlib```
 
@@ -37,10 +35,8 @@ Continue to the [Standard Central Installation](#Central), [User-only Installati
 ```sudo yum install numpy```
 1. Install pip  
 ```sudo yum install python-pip```
-1. *Optional:* Install gtk (only necessary for live visualisation)  
-```sudo yum install pygtk2```
 1. *Optional:* Install matplotlib (often used in PyNN scripts for plotting graphs)  
-```sudo apt-get install python-matplotlib```
+```sudo yum install python-matplotlib```
 
 Continue to the [Standard Central Installation](#Central), [User-only Installation](#User) or [Virtualenv Installation](#Virtualenv) to install the remaining requirements.
 
@@ -53,9 +49,7 @@ Continue to the [Standard Central Installation](#Central), [User-only Installati
 ```sudo port install py27-numpy```
 1. Install pip  
 ```sudo port install py27-pip```  
-```sudo port select --set pip pip-27```
-1. *Optional:* Install gtk (only necessary for live visualisation)  
-```sudo port install py27-pygtk```
+```sudo port select --set pip pip27```
 1. *Optional:* Install matplotlib (often used in PyNN scripts for plotting graphs)  
 ```sudo port install py27-matplotlib```
 
@@ -65,12 +59,6 @@ Continue to the [Standard Central Installation](#Central), [User-only Installati
 1. Download and install [Python](https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win32/python-2.7.6.msi)
 1. Download and install [numpy](https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win32/numpy-MKL-1.8.1.win32-py2.7.exe)
 1. Download and install [setuptools](https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win32/setuptools-5.8.win32-py2.7.exe) and [pip] (https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win32/pip-1.5.6.win32-py2.7.exe)
-1. *Optional:* Download and install gtk and pygtk (only necessary for live visualisation)
-    1. Extract [gtk](https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win32/gtk.-bundle_2.22.1-20101227_win32.zip) to the location of your choice (C:\gtk\ is recommended)
-    1. Download and install
-[py2cairo](https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win32/py2cairo-1.10.0.win32-py2.7.exe),
-[pygobject](https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win32/pygobject-2.28.6.win32-py2.7.exe) and 
-[pygtk](https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win32/pygtk-2.22.0.win32-py2.7.exe)
 1. *Optional:* Download and install matplotlib (often used in PyNN scripts for plotting graphs)
     1. Download and install 
 [dateutil](https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win32/python-dateutil-2.2.win32-py2.7.exe), 
@@ -84,14 +72,6 @@ Continue to [edit your PATH](#WindowsPath), before installing the remaining requ
 1. Download and install [Python](https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win64/python-2.7.6.amd64.msi)
 1. Download and install [numpy](https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win64/numpy-MKL-1.8.1.win-amd64-py2.7.exe)
 1. Download and install [setuptools](https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win64/setuptools-5.8.win-amd64-py2.7.exe) and [pip] (https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win64/pip-1.5.6.win-amd64-py2.7.exe)
-1. *Optional:* Download and install gtk (only necessary for live visualisation)
-    1. Extract 
-[gtk](https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win64/gtk+-bundle_2.22.1-20101229_win64.zip)
-to the location of your choice (C:\gtk\ is recommended)
-    1. Download and install 
-[py2cairo](https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win64/py2cairo-1.10.0.win-amd64-py2.7.exe), 
-[pygobject](https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win64/pygobject-2.28.6.win-amd64-py2.7.exe) and 
-[pygtk](https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win64/pygtk-2.22.0.win-amd64-py2.7.exe)
 1. *Optional:* Download and install matplotlib (often used in PyNN scripts for plotting graphs)
     1. Download and install
 [dateutil](https://github.com/SpiNNakerManchester/github.SpiNNakerManchester.io/releases/download/v1.0-win64/python-dateutil-2.2.win-amd64-py2.7.exe), 
@@ -121,8 +101,6 @@ These instructions will install the required packages in a central location.  If
 ```pip install sPyNNaker --pre```
 1. Install pyNN-SpiNNaker  
 ```pip install pyNN-SpiNNaker --pre```
-1. *Optional:* Install Visualiser (only if you also chose to install gtk)  
-```pip install SpiNNaker_Visualiser --pre```
 
 You can now [configure](#Configuration) your environment.
 
@@ -133,8 +111,6 @@ These instructions will install the required packages only for the current user 
 ```pip install sPyNNaker --user --pre```
 1. Install pyNN-SpiNNaker  
 ```pip install pyNN-SpiNNaker --user --pre```
-1. *Optional:* Install Visualiser (only if you also chose to install gtk)  
-```pip install SpiNNaker_Visualiser --user --pre```
 
 You can now [configure](#Configuration) your environment.
 
@@ -158,12 +134,6 @@ The installation of virtualenv and the linking to the external libraries is plat
 1. Link numpy to the virtualenv  
 ```ln -s /usr/lib/python2.7/dist-packages/numpy $VIRTUAL_ENV/lib/python2.7/site-packages/numpy```  
 ```ln -s /usr/lib/python2.7/dist-packages/numpy-1.8.0-py2.7.egg-info $VIRTUAL_ENV/lib/python2.7/site-packages/numpy-1.8.0-py2.7.egg-info```
-1. *Optional:* link gtk to the virtualenv (only if you chose to install gtk)  
-```ln -s /usr/lib/python2.7/dist-packages/cairo $VIRTUAL_ENV/lib/python2.7/site-packages/cairo```  
-```ln -s /usr/lib/python2.7/dist-packages/glib $VIRTUAL_ENV/lib/python2.7/site-packages/glib```  
-```ln -s /usr/lib/python2.7/dist-packages/gobject $VIRTUAL_ENV/lib/python2.7/site-packages/gobject```  
-```ln -s /usr/lib/python2.7/dist-packages/gtk-2.0 $VIRTUAL_ENV/lib/python2.7/site-packages/gtk-2.0```  
-```ln -s /usr/lib/python2.7/dist-packages/pygtk.pth $VIRTUAL_ENV/lib/python2.7/site-packages/pygtk.pth```
 1. *Optional:* link matplotlib to the virtualenv and install dependencies (only if you chose to install matplotlib)  
 ```pip install python-dateutil```  
 ```pip install pyparsing```  
@@ -173,8 +143,6 @@ The installation of virtualenv and the linking to the external libraries is plat
 ```pip install sPyNNaker --pre```
 1. Install pyNN-SpiNNaker  
 ```pip install pyNN-SpiNNaker --pre```
-1. *Optional:* Install Visualiser (only if you also chose to install gtk)  
-```pip install SpiNNaker_Visualiser --pre```
 
 You can now [configure](#Configuration) your environment.
 
@@ -188,12 +156,6 @@ You can now [configure](#Configuration) your environment.
 1. Link numpy to the virtualenv  
 ```ln -s /usr/lib/python2.7/site-packages/numpy $VIRTUAL_ENV/lib/python2.7/site-packages/numpy```  
 ```ln -s /usr/lib/python2.7/site-packages/numpy-1.8.0-py2.7.egg-info $VIRTUAL_ENV/lib/python2.7/site-packages/numpy-1.8.0-py2.7.egg-info```
-1. *Optional:* link gtk to the virtualenv (only if you chose to install gtk)  
-```ln -s /usr/lib/python2.7/site-packages/cairo $VIRTUAL_ENV/lib/python2.7/site-packages/cairo```  
-```ln -s /usr/lib/python2.7/site-packages/glib $VIRTUAL_ENV/lib/python2.7/site-packages/glib```  
-```ln -s /usr/lib/python2.7/site-packages/gobject $VIRTUAL_ENV/lib/python2.7/site-packages/gobject```  
-```ln -s /usr/lib/python2.7/site-packages/gtk-2.0 $VIRTUAL_ENV/lib/python2.7/site-packages/gtk-2.0```  
-```ln -s /usr/lib/python2.7/site-packages/pygtk.pth $VIRTUAL_ENV/lib/python2.7/site-packages/pygtk.pth```
 1. *Optional:* link matplotlib to the virtualenv and install dependencies (only if you chose to install matplotlib)  
 ```pip install python-dateutil```  
 ```pip install pyparsing```  
@@ -203,8 +165,6 @@ You can now [configure](#Configuration) your environment.
 ```pip install sPyNNaker --pre```
 1. Install pyNN-SpiNNaker  
 ```pip install pyNN-SpiNNaker --pre```
-1. *Optional:* Install Visualiser (only if you also chose to install gtk)  
-```pip install SpiNNaker_Visualiser --pre```
 
 You can now [configure](#Configuration) your environment.
 
@@ -218,12 +178,6 @@ You can now [configure](#Configuration) your environment.
 1. Link numpy to the virtualenv  
 ```ln -s /usr/lib64/python2.7/site-packages/numpy $VIRTUAL_ENV/lib/python2.7/site-packages/numpy```  
 ```ln -s /usr/lib64/python2.7/site-packages/numpy-1.8.0-py2.7.egg-info $VIRTUAL_ENV/lib/python2.7/site-packages/numpy-1.8.0-py2.7.egg-info```
-1. *Optional:* link gtk to the virtualenv (only if you chose to install gtk)  
-```ln -s /usr/lib64/python2.7/site-packages/cairo $VIRTUAL_ENV/lib/python2.7/site-packages/cairo```  
-```ln -s /usr/lib64/python2.7/site-packages/glib $VIRTUAL_ENV/lib/python2.7/site-packages/glib```  
-```ln -s /usr/lib64/python2.7/site-packages/gobject $VIRTUAL_ENV/lib/python2.7/site-packages/gobject```  
-```ln -s /usr/lib64/python2.7/site-packages/gtk-2.0 $VIRTUAL_ENV/lib/python2.7/site-packages/gtk-2.0```  
-```ln -s /usr/lib64/python2.7/site-packages/pygtk.pth $VIRTUAL_ENV/lib/python2.7/site-packages/pygtk.pth```
 1. *Optional:* link matplotlib to the virtualenv and install dependencies (only if you chose to install matplotlib)  
 ```pip install python-dateutil```  
 ```pip install pyparsing```  
@@ -233,8 +187,6 @@ You can now [configure](#Configuration) your environment.
 ```pip install sPyNNaker --pre```
 1. Install pyNN-SpiNNaker  
 ```pip install pyNN-SpiNNaker --pre```
-1. *Optional:* Install Visualiser (only if you also chose to install gtk)  
-```pip install SpiNNaker_Visualiser --pre```
 
 You can now [configure](#Configuration) your environment.
 
@@ -248,12 +200,6 @@ You can now [configure](#Configuration) your environment.
 1. Link numpy to the virtualenv  
 ```ln -s /opt/local/Library/Frameworks/Python.framework/Versions/2.7/lib/python2.7/site-packages/numpy $VIRTUAL_ENV/lib/python2.7/site-packages/numpy```  
 ```ln -s /opt/local/Library/Frameworks/Python.framework/Versions/2.7/lib/python2.7/site-packages/numpy-1.9.0-py2.7.egg-info $VIRTUAL_ENV/lib/python2.7/site-packages/numpy-1.9.0-py2.7.egg-info```
-1. *Optional:* link gtk to the virtualenv (only if you chose to install gtk)  
-```ln -s /opt/local/Library/Frameworks/Python.framework/Versions/2.7/lib/python2.7/site-packages/cairo $VIRTUAL_ENV/lib/python2.7/site-packages/cairo```  
-```ln -s /opt/local/Library/Frameworks/Python.framework/Versions/2.7/lib/python2.7/site-packages/glib $VIRTUAL_ENV/lib/python2.7/site-packages/glib```  
-```ln -s /opt/local/Library/Frameworks/Python.framework/Versions/2.7/lib/python2.7/site-packages/gobject $VIRTUAL_ENV/lib/python2.7/site-packages/gobject```  
-```ln -s /opt/local/Library/Frameworks/Python.framework/Versions/2.7/lib/python2.7/site-packages/gtk-2.0 $VIRTUAL_ENV/lib/python2.7/site-packages/gtk-2.0```  
-```ln -s /opt/local/Library/Frameworks/Python.framework/Versions/2.7/lib/python2.7/site-packages/pygtk.pth $VIRTUAL_ENV/lib/python2.7/site-packages/pygtk.pth```
 1. *Optional:* link matplotlib to the virtualenv and install dependencies (only if you chose to install matplotlib)  
 ```pip install python-dateutil```  
 ```pip install pyparsing```  
@@ -263,8 +209,6 @@ You can now [configure](#Configuration) your environment.
 ```pip install sPyNNaker --pre```
 1. Install pyNN-SpiNNaker  
 ```pip install pyNN-SpiNNaker --pre```
-1. *Optional:* Install Visualiser (only if you also chose to install gtk)  
-```pip install SpiNNaker_Visualiser --pre```
 
 You can now [configure](#Configuration) your environment.
 
@@ -280,12 +224,6 @@ You can now [configure](#Configuration) your environment.
 1. Link numpy to the virtualenv  
 ```mklink /D %VIRTUAL_ENV%\Lib\site-packages\numpy C:\Python27\Lib\site-packages\numpy```  
 ```mklink %VIRTUAL_ENV%\Lib\site-packages\numpy-1.8.0-py2.7.egg-info C:\Python27\site-packages\numpy-1.8.0-py2.7.egg-info```
-1. *Optional:* link gtk to the virtualenv (only if you chose to install gtk)  
-```mklink /D %VIRTUAL_ENV%\Lib\site-packages\cairo C:\Python27\Lib\site-packages\cairo```  
-```mklink /D %VIRTUAL_ENV%\Lib\site-packages\glib C:\Python27\Lib\site-packages\glib```  
-```mklink /D %VIRTUAL_ENV%\Lib\site-packages\gobject C:\Python27\Lib\site-packages\gobject```  
-```mklink /D %VIRTUAL_ENV%\Lib\site-packages\gtk2.0 C:\Python27\Lib\site-packages\gtk2.0```  
-```mklink %VIRTUAL_ENV%\Lib\site-packages\pygtk.pth C:\Python27\Lib\site-packages\pygtk.pth```
 1. *Optional:* link matplotlib to the virtualenv and install dependencies (only if you chose to install matplotlib)  
 ```pip install python-dateutil```  
 ```pip install pyparsing```  
@@ -295,8 +233,6 @@ You can now [configure](#Configuration) your environment.
 ```pip install sPyNNaker --pre```
 1. Install pyNN-SpiNNaker  
 ```pip install pyNN-SpiNNaker --pre```
-1. *Optional:* Install Visualiser (only if you also chose to install gtk)  
-```pip install SpiNNaker_Visualiser --pre```
 
 You can now [configure](#Configuration) your environment.
 
@@ -313,7 +249,7 @@ version = None
 Within the file, you should set ```machineName``` to the IP address or hostname of your SpiNNaker machine, and ```version``` to the version of your SpiNNaker board; this will almost certainly be "3" for a 4-chip board or "5" on a 48-chip board.
 
 ## <a name="Examples"></a> Running some examples
-1. Download the examples from [here](https://github.com/SpiNNakerManchester/PyNNExamples/archive/1.0.2.zip) (zip) or [here](https://github.com/SpiNNakerManchester/PyNNExamples/archive/1.0.2.tar.gz) (tar.gz)
+1. Download the examples from [here](https://github.com/SpiNNakerManchester/PyNNExamples/archive/2014.12-rc-01.zip) (zip) or [here](https://github.com/SpiNNakerManchester/PyNNExamples/archive/2014.12-rc-01.tar.gz) (tar.gz)
 1. Extract the archive
 1. Go to the "examples" folder
 1. Run:  
