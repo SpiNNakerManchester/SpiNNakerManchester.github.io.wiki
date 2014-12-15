@@ -143,7 +143,7 @@ The installation of virtualenv and the linking to the external libraries is plat
 ```ln -s /usr/lib/python2.7/dist-packages/numpy $VIRTUAL_ENV/lib/python2.7/site-packages/```  
 ```ln -s /usr/lib/python2.7/dist-packages/numpy-*-py2.7.egg-info $VIRTUAL_ENV/lib/python2.7/site-packages/```
 1. Link scipy to the virtualenv
-```ln -s /usr/lib/python2.7/dist-packages/scipy $VIRTUAL_ENV/lib/python2.7/dist-packages/```  
+```ln -s /usr/lib/python2.7/dist-packages/scipy $VIRTUAL_ENV/lib/python2.7/site-packages/```  
 ```ln -s /usr/lib/python2.7/dist-packages/scipy-*.egg-info $VIRTUAL_ENV/lib/python2.7/site-packages/```
 1. *Optional:* link matplotlib to the virtualenv and install dependencies (only if you chose to install matplotlib)  
 ```pip install python-dateutil```  
