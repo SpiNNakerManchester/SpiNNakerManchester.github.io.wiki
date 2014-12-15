@@ -141,7 +141,7 @@ The installation of virtualenv and the linking to the external libraries is plat
 ```source <name>/bin/activate```
 1. Link numpy to the virtualenv  
 ```ln -s /usr/lib/python2.7/dist-packages/numpy $VIRTUAL_ENV/lib/python2.7/site-packages/```  
-```ln -s /usr/lib/python2.7/dist-packages/numpy-*-py2.7.egg-info $VIRTUAL_ENV/lib/python2.7/site-packages/```
+```ln -s /usr/lib/python2.7/dist-packages/numpy-*.egg-info $VIRTUAL_ENV/lib/python2.7/site-packages/```
 1. Link scipy to the virtualenv  
 ```ln -s /usr/lib/python2.7/dist-packages/scipy $VIRTUAL_ENV/lib/python2.7/site-packages/```  
 ```ln -s /usr/lib/python2.7/dist-packages/scipy-*.egg-info $VIRTUAL_ENV/lib/python2.7/site-packages/```
@@ -166,10 +166,10 @@ You can now [configure](#Configuration) your environment.
 ```source <name>/bin/activate```
 1. Link numpy to the virtualenv  
 ```ln -s /usr/lib/python2.7/site-packages/numpy $VIRTUAL_ENV/lib/python2.7/site-packages/```  
-```ln -s /usr/lib/python2.7/site-packages/numpy-*-py2.7.egg-info $VIRTUAL_ENV/lib/python2.7/site-packages/```
+```ln -s /usr/lib/python2.7/site-packages/numpy-*.egg-info $VIRTUAL_ENV/lib/python2.7/site-packages/```
 1. Link scipy to the virtualenv  
 ```ln -s /usr/lib/python2.7/site-packages/scipy $VIRTUAL_ENV/lib/python2.7/site-packages/```  
-```ln -s /usr/lib/python2.7/site-packages/scipy-*-py2.7.egg-info $VIRTUAL_ENV/lib/python2.7/site-packages/```
+```ln -s /usr/lib/python2.7/site-packages/scipy-*.egg-info $VIRTUAL_ENV/lib/python2.7/site-packages/```
 1. *Optional:* link matplotlib to the virtualenv and install dependencies (only if you chose to install matplotlib)  
 ```pip install python-dateutil```  
 ```pip install pyparsing```  
@@ -216,10 +216,10 @@ You can now [configure](#Configuration) your environment.
 ```source <name>/bin/activate```
 1. Link numpy to the virtualenv  
 ```ln -s /opt/local/Library/Frameworks/Python.framework/Versions/2.7/lib/python2.7/site-packages/numpy $VIRTUAL_ENV/lib/python2.7/site-packages/```  
-```ln -s /opt/local/Library/Frameworks/Python.framework/Versions/2.7/lib/python2.7/site-packages/numpy-*-py2.7.egg-info $VIRTUAL_ENV/lib/python2.7/site-packages/```
+```ln -s /opt/local/Library/Frameworks/Python.framework/Versions/2.7/lib/python2.7/site-packages/numpy-*.egg-info $VIRTUAL_ENV/lib/python2.7/site-packages/```
 1. Link scipy to the virtualenv  
 ```ln -s /opt/local/Library/Frameworks/Python.framework/Versions/2.7/lib/python2.7/site-packages/scipy $VIRTUAL_ENV/lib/python2.7/site-packages/```  
-```ln -s /opt/local/Library/Frameworks/Python.framework/Versions/2.7/lib/python2.7/site-packages/scipy-*-py2.7.egg-info $VIRTUAL_ENV/lib/python2.7/site-packages/```
+```ln -s /opt/local/Library/Frameworks/Python.framework/Versions/2.7/lib/python2.7/site-packages/scipy-*.egg-info $VIRTUAL_ENV/lib/python2.7/site-packages/```
 1. *Optional:* link matplotlib to the virtualenv and install dependencies (only if you chose to install matplotlib)  
 ```pip install python-dateutil```  
 ```pip install pyparsing```  
