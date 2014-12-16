@@ -48,29 +48,29 @@ If we look at the parameters from reverseIPTagableVertex vertex:
 There are 11 parameters here where many of them are set to default values. 
 **NOTE**: If the end user is initialising this model via a PyNN population, then parameters 6 and 10 are included automatically via the [PyNN population](https://github.com/SpiNNakerManchester/sPyNNaker/blob/workshop_jan_2015_code-freeze/spynnaker/pyNN/models/pynn_population.py) initialisation code on lines 73 and 74. 
 
-1. **n_neurons**: The number of _n_neurons_ that are encapsulated within this model. We'd recommend that for a basic ReverseIpTagMultiCastSource there should only be 1 neuron.
+* **n_neurons**: The number of _n_neurons_ that are encapsulated within this model. We'd recommend that for a basic ReverseIpTagMultiCastSource there should only be 1 neuron.
 
-1. **Host_port_number**: The _port number_ which packets are going to be sent to from the external data generator. An example of this would be a spike generator that exists on the host and injects spikes to the SpiNNaker machine on port 19876.
+* **Host_port_number**: The _port number_ which packets are going to be sent to from the external data generator. An example of this would be a spike generator that exists on the host and injects spikes to the SpiNNaker machine on port 19876.
 
-1. **host_ip_address**: The _hostname_ which packets are going to be sent to from the external data generator. An example of this would be a spike generator that exists on the host and injects spikes to the SpiNNaker machine on the Ethernet connection with IP address 192.168.182.2. Both 2 and 3 result in a definition of a socket.
+* **host_ip_address**: The _hostname_ which packets are going to be sent to from the external data generator. An example of this would be a spike generator that exists on the host and injects spikes to the SpiNNaker machine on the Ethernet connection with IP address 192.168.182.2. Both the **Host_port_number** and **host_ip_address** result in a definition of a socket.
 
-1. **virtual_key**: The key that the ReverseIpTagMultiCastSource is going to use when transmitting the MC packets. This is required to be a single key, as the current tool chain does not support multiple key sets. The reason you need to define a key is that the MC packets are routed via routing entries within the SpiNNaker machine, therefore the tool chain needs to know what key your going to transmit with so that it can set up routers correctly.
+* **virtual_key**: The key that the ReverseIpTagMultiCastSource is going to use when transmitting the MC packets. This is required to be a single key, as the current tool chain does not support multiple key sets. The reason you need to define a key is that the MC packets are routed via routing entries within the SpiNNaker machine, therefore the tool chain needs to know what key your going to transmit with so that it can set up routers correctly.
 
-1. **label**: The string definition of the population. This is just a user readable id which is used in reports.
+* **label**: The string definition of the population. This is just a user readable id which is used in reports.
 
-1. **machine_time_step**: This is the execution time in ms which a timer tic is expected to execute in. This works in collaberation with the **time_scale_factor** which slows the system down even further. This is required to support the model knowing when to finish running.
+* **machine_time_step**: This is the execution time in ms which a timer tic is expected to execute in. This works in collaberation with the **time_scale_factor** which slows the system down even further. This is required to support the model knowing when to finish running.
 
-1. **timescale_factor**: This is the second parameter to control how quickly the model exeuctes on the machine, this is a multiplication factor to the **machine_time_step**. This means that a **machine_time_step** of 1000 (1ms) and a **timescale_factor** of 10 would result in a timer tic interupt being set off every 10 milliseconds. Even though the timer tic interupt is being set off every 10 milliseconds, the model code still operates as if it was running at 1ms time steps.
+* **timescale_factor**: This is the second parameter to control how quickly the model exeuctes on the machine, this is a multiplication factor to the **machine_time_step**. This means that a **machine_time_step** of 1000 (1ms) and a **timescale_factor** of 10 would result in a timer tic interupt being set off every 10 milliseconds. Even though the timer tic interupt is being set off every 10 milliseconds, the model code still operates as if it was running at 1ms time steps.
 
-1. **tag**: This is the _tag_ id used by the IPTAG system used by SpiNNaker to control where packets going in and out of SpiNNaker go in relation to sockets and processors.
+* **tag**: This is the _tag_ id used by the IPTAG system used by SpiNNaker to control where packets going in and out of SpiNNaker go in relation to sockets and processors.
 
 **NOTE:** Parameters 9 to 11 are all to program the model for the type of EIEIO messages it should expect to receive.
 
-8. **check_key**: This is a boolean value which if set makes the c code check that the key being transmitted by the EIEIO message packet is valid for the routing entry it was set up for. If the key does not meet the correct key, the packet is not sent to the router to travel through the communciation fabric. This is because it is unlikely to have a routing entry and therefore will be snet to the local monitor core and dropped. 
+* **check_key**: This is a boolean value which if set makes the c code check that the key being transmitted by the EIEIO message packet is valid for the routing entry it was set up for. If the key does not meet the correct key, the packet is not sent to the router to travel through the communciation fabric. This is because it is unlikely to have a routing entry and therefore will be snet to the local monitor core and dropped. 
 
-8. **prefix**: This a 32 bit number which is used if the EIEIO packet being injected into SpiNNaker contains 16 bit keys. This is because keys within SpiNNaker are 32 bit numbers and therefore a 16 bit key is ambiguous in how to represent it within the routing system of SpiNNaker. If the EIEIO packet does include 16 bit keys, this prefix is or-ed with the key which has been left shifted by **key_left_shift** dedetermined in parameter 11. 
+* **prefix**: This a 32 bit number which is used if the EIEIO packet being injected into SpiNNaker contains 16 bit keys. This is because keys within SpiNNaker are 32 bit numbers and therefore a 16 bit key is ambiguous in how to represent it within the routing system of SpiNNaker. If the EIEIO packet does include 16 bit keys, this prefix is or-ed with the key which has been left shifted by **key_left_shift** dedetermined in parameter 11. 
 
-8. **key_left_shift**: This is a integer value between 0 and 11 which deduces how much to shift the key when or-ing the default prefix specificed in parameter 9.  
+* **key_left_shift**: This is a integer value between 0 and 11 which deduces how much to shift the key when or-ing the default prefix specificed by the **prefix** parameter.  
 
 
 
