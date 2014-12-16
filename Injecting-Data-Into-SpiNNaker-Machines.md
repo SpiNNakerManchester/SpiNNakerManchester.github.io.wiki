@@ -56,11 +56,27 @@ Lines 26 to 30 shows a set of paramters for configuring the _ReverseIpTagMultiCa
 
 ### Packet Injector
 
-If you now look at the [host_based_injector_tester.py](https://github.com/SpiNNakerManchester/sPyNNakerExternalDevicesPlugin/blob/master/examples/host_based_injector_tester.py) you will see a seqeunce of EIEIO messages being created and transmitted to a SpiNNaker machine. 
+If you now look at the [host_based_injector_tester.py](https://github.com/SpiNNakerManchester/sPyNNakerExternalDevicesPlugin/blob/master/examples/host_based_injector_tester.py) you will see a seqeunce of EIEIO messages being created and transmitted to a SpiNNaker machine. If you look at line 8, you will find a **ReverseIPTagConnection** (imported on line 5) which has been instantiated to connect to the SpiNNaker board on hostname **spinn-9.cs.man.ac.uk** on the same port number (12345) as defined in the spike_injection's **ReverseIpTagMultiCastSource** port.
 
-**NOTE: Beofre running this example, please change the parameter _remote_host_ to point to your own board.**
-`udp_connection = ReverseIPTagConnection(remote_host="spinn-9.cs.man.ac.uk",
+**NOTE: Before running this example, please change the parameter _remote_host_ to point to your own board.**
+
+`from spinnman.connections.udp_packet_connections.reverse_iptag_connection import ReverseIPTagConnection
+...
+udp_connection = ReverseIPTagConnection(remote_host="spinn-9.cs.man.ac.uk",
                                         remote_port=12345)`
+
+As this example is in python, you can import the data structures used by [spinnman](https://github.com/SpiNNakerManchester/SpiNNMan) to handle EIEIO Messages (as seen on lines 1 to 4) which consist of a [EIEIOHeader](https://github.com/SpiNNakerManchester/SpiNNMan/blob/master/spinnman/messages/eieio/eieio_header.py), [EIEIOMessage](https://github.com/SpiNNakerManchester/SpiNNMan/blob/master/spinnman/messages/eieio/eieio_message.py), [EIEIOCommandMesage](https://github.com/SpiNNakerManchester/SpiNNMan/blob/master/spinnman/messages/eieio/eieio_command_message.py), [EIEIOCommandHeader](https://github.com/SpiNNakerManchester/SpiNNMan/blob/master/spinnman/messages/eieio/eieio_command_header.py), [EIEIOTypeParam](https://github.com/SpiNNakerManchester/SpiNNMan/blob/master/spinnman/messages/eieio/eieio_prefix_type.py), ). A EIEIO message contains a EIEIO header object as well as a byte_array for data. 
+
+**NOTE**: There is no need to instantiate the data part of the EIEIOMessage but we do so here for completeness. 
+
+`from spinnman.messages.eieio.eieio_header import EIEIOHeader
+from spinnman.messages.eieio.eieio_message import EIEIOMessage
+from spinnman.messages.eieio.eieio_type_param import EIEIOTypeParam
+from spinnman.messages.eieio.eieio_prefix_type import EIEIOPrefixType`
+
+
+
+
 
 
 
