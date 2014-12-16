@@ -25,7 +25,45 @@ This means that the reverse_ip_tag_mulit_cast_source model expects packets being
 
 ## <a name="example"></a> Example Usage
 
-If you go to [sPNNakerWithExternalDevices/examples/spike_injection.py](https://github.com/SpiNNakerManchester/sPyNNakerExternalDevicesPlugin/blob/master/examples/spike_injection.py) you will find a synfire chain which is stimulated by spike source external to the SpiNNaker machine. The [sPNNakerWithExternalDevices/examples/host_based_injector_tester.py](https://github.com/SpiNNakerManchester/sPyNNakerExternalDevicesPlugin/blob/master/examples/host_based_injector_tester.py) which sends a collection of messages EIEIO which covers the entire combination of EIEIO headers. It is worth noting that no sPynnaker models handles MC packets with payloads, so it is recommended to not send packet with payloads unless you have some proxy model to handle the transition between MC with payload into a MC packet for transmissions.
+If you go to [sPNNakerWithExternalDevices/examples/spike_injection.py](https://github.com/SpiNNakerManchester/sPyNNakerExternalDevicesPlugin/blob/master/examples/spike_injection.py) you will find a synfire chain which is stimulated by spike source external to the SpiNNaker machine. The [sPNNakerWithExternalDevices/examples/host_based_injector_tester.py](https://github.com/SpiNNakerManchester/sPyNNakerExternalDevicesPlugin/blob/master/examples/host_based_injector_tester.py) which sends a collection of messages EIEIO which covers the entire combination of EIEIO headers. 
+
+**NOTE**: It is worth noting that no sPynnaker models handles MC packets with payloads, so it is recommended to not send packet with payloads unless you have some proxy model to handle the transition between MC with payload into a MC packet for transmissions.
+
+### Spike Injected Synfire chain
+
+If you look at the [spike_injection](https://github.com/SpiNNakerManchester/sPyNNakerExternalDevicesPlugin/blob/master/examples/spike_injection.py) example code on line 39-42 you will see an instantiation of a _ReverseIpTagMultiCastSource_ model which is inheirtted from the [sPyNNakerExternalDevicesPlugin](https://github.com/SpiNNakerManchester/sPyNNakerExternalDevicesPlugin) module (referred to by the **_externaldevices_**). 
+
+`populations.append(
+    frontend.Population(nNeurons, externaldevices.ReverseIpTagMultiCastSource,
+                        cell_params_spike_injector_with_prefix,
+                        label='spike_injector_1'))`
+
+Lines 20 to 30 show two different sets of parameters used to configure the _ReverseIpTagMultiCastSource_. Lines 20 to 25 define a _ReverseIpTagMultiCastSource_ which does not contain a prefix, and therefore EIEIO packets being transmitted to the SpiNNaker machine on port 12345 will require to contain a 32 bit key.
+
+`cell_params_spike_injector = {'host_port_number' : 12345,
+                              'host_ip_address'  : "localhost",
+                              'virtual_key'      : 458752,
+                              'prefix'           : None,
+                              'tag'              : None}`
+
+Lines 26 to 30 shows a set of paramters for configuring the _ReverseIpTagMultiCastSource_ which does contain a prefix to added to top 16 bits of any key (in this case, the value **7**) contained within a recieved EIEIO message. Yet again, this model is configured to receive EIEIO packets sent to the SpiNNaker machine on port 12345.
+
+`cell_params_spike_injector_with_prefix = {'host_port_number' : 12345,
+                                          'host_ip_address'  : "localhost",
+                                          'virtual_key'      : 458752,
+                                          'prefix'           : 7,
+                                          'tag'              : None}`
+
+### Packet Injector
+
+If you now look at the [host_based_injector_tester.py](https://github.com/SpiNNakerManchester/sPyNNakerExternalDevicesPlugin/blob/master/examples/host_based_injector_tester.py) you will see a seqeunce of EIEIO messages being created and transmitted to a SpiNNaker machine. 
+
+**NOTE: Beofre running this example, please change the parameter _remote_host_ to point to your own board.**
+`udp_connection = ReverseIPTagConnection(remote_host="spinn-9.cs.man.ac.uk",
+                                        remote_port=12345)`
+
+
+
 
 
 
