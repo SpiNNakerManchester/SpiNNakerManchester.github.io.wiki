@@ -32,6 +32,13 @@ For user support beyond what is avilable on these wiki pages. Please go to the g
 
 [2.5 AER_dev_sim An external device simulator for EIEIO interfacing](https://github.com/SpiNNakerManchester/SpiNNakerManchester.github.io/wiki/2.5-AER_dev_sim---An-external-device-simulator-for-EIEIO-interfacing)
 
-regards
-The SpiNNaker software team
+[2.6 Rerunning PyNN scripts](https://github.com/SpiNNakerManchester/SpiNNakerManchester.github.io/wiki/2.6-Rerunning-PyNN-scripts)
+
+[Offline viewing of the wiki pages](https://github.com/SpiNNakerManchester/SpiNNakerManchester.github.io/wiki/Offline-viewing-of-the-wiki-pages)
+
+[Spinnaker workshops](https://github.com/SpiNNakerManchester/SpiNNakerManchester.github.io/wiki/Spinnaker-workshops)
+
+
+
+We hope you like the software and find it useful from The SpiNNaker software team
 
