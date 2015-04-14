@@ -3,6 +3,7 @@ Welcome to the github.SpiNNakerManchester.io wiki!
 For user support beyond what is avilable on these wiki pages. Please go to the google group located at: http://tinyurl.com/SpiNNakerUserGroup
 
 **Contents**
+
 [0.1 PyNN on SpiNNaker Pre release Installation Guide](https://github.com/SpiNNakerManchester/SpiNNakerManchester.github.io/wiki/0.1-PyNN-on-SpiNNaker-Pre-release-Installation-Guide)
 
 [0.2 PyNN on SpiNNaker Installation Guide](https://github.com/SpiNNakerManchester/SpiNNakerManchester.github.io/wiki/0.2-PyNN-on-SpiNNaker-Installation-Guide)
