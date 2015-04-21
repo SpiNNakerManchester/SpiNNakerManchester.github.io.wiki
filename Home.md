@@ -42,9 +42,7 @@ For user support beyond what is avilable on these wiki pages. Please go to the g
 
 [2015.003: Just-Testing : 1.2 PyNN on SpiNNaker Extension Development Guide](https://github.com/SpiNNakerManchester/SpiNNakerManchester.github.io/wiki/2015.003:-Just-Testing-:-1.2-PyNN-on-SpiNNaker-Extension-Development-Guide)
 
-[2015.003: Just-Testing : 1.3 C Development for SpiNNaker](https://github.com/SpiNNakerManchester/SpiNNakerManchester.github.io/wiki/1.3-C-Development-for-SpiNNaker)
-
-[2015.003: Just-Testing : 1.3 C Development for SpiNNaker Pre_release](https://github.com/SpiNNakerManchester/SpiNNakerManchester.github.io/wiki/2015.003:-Just-Testing-:-1.3-C-Development-for-SpiNNaker)
+[2015.003: Just-Testing : 1.3 C Development for SpiNNaker](https://github.com/SpiNNakerManchester/SpiNNakerManchester.github.io/wiki/2015.003:-Just-Testing-:-1.3-C-Development-for-SpiNNaker)
 
 [2015.003: Just-Testing : 2.1 Injecting Data Into SpiNNaker Machines](https://github.com/SpiNNakerManchester/SpiNNakerManchester.github.io/wiki/2015.003:-Just-Testing-:-2.1-Injecting-Data-Into-SpiNNaker-Machines)
 
