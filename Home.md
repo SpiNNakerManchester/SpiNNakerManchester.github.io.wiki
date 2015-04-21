@@ -18,7 +18,7 @@ For user support beyond what is avilable on these wiki pages. Please go to the g
 
 [2015.004: Little-Rascal : 1.3 C Development for SpiNNaker](https://github.com/SpiNNakerManchester/SpiNNakerManchester.github.io/wiki/2015.004:-Little-Rascal-:-1.3-C-Development-for-SpiNNaker)
 
-[2015.004: Little-Rascal : 2.1 Injecting Data Into SpiNNaker Machines](https://github.com/SpiNNakerManchester/SpiNNakerManchester.github.io/wiki/2015.004:-Little-Rascal-:-2.1-pre_release-Injecting-Data-Into-SpiNNaker-Machines)
+[2015.004: Little-Rascal : 2.1 Injecting Data Into SpiNNaker Machines](https://github.com/SpiNNakerManchester/SpiNNakerManchester.github.io/wiki/2015.004:-Little-Rascal-:-2.1-Injecting-Data-Into-SpiNNaker-Machines)
 
 [2015.004: Little-Rascal : 2.2 Extracting data from a simulation on a SpiNNaker machine in real time](https://github.com/SpiNNakerManchester/SpiNNakerManchester.github.io/wiki/2015.004:-Little-Rascal-:-2.2-Extracting-data-from-a-simulation-on-a-SpiNNaker-machine-in-real-time)
 
