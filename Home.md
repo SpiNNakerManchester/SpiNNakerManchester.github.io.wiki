@@ -2,9 +2,7 @@ Welcome to the github.SpiNNakerManchester.io wiki!
 
 For user support beyond what is avilable on these wiki pages. Please go to the google group located at: http://tinyurl.com/SpiNNakerUserGroup
 
-**Contents**
-
-1. spynnaker version 2015.004 (Little-Rascal)
+#spynnaker version 2015.004 (Little-Rascal)
 
 [2015.004: Little-Rascal : 0.1 PyNN on SpiNNaker Pre release Installation Guide](https://github.com/SpiNNakerManchester/SpiNNakerManchester.github.io/wiki/2015.004:-Little-Rascal-:-0.1-PyNN-on-SpiNNaker-Pre-release-Installation-Guide)
 
@@ -30,7 +28,7 @@ For user support beyond what is avilable on these wiki pages. Please go to the g
 
 [2015.004: Little-Rascal : 2.6 AER_dev_sim An external device simulator for EIEIO interfacing](https://github.com/SpiNNakerManchester/SpiNNakerManchester.github.io/wiki/2015.004:-Little-Rascal-:-2.6-AER_dev_sim---An-external-device-simulator-for-EIEIO-interfacing)
 
-1. spynnaker version 2015.003 (Just-Testing)
+#spynnaker version 2015.003 (Just-Testing)
 
 [2015.003: Just-Testing : 0.1 PyNN on SpiNNaker Pre release Installation Guide](https://github.com/SpiNNakerManchester/SpiNNakerManchester.github.io/wiki/2015.003:-Just-Testing-:-0.1-PyNN-on-SpiNNaker-Pre-release-Installation-Guide)
 
@@ -54,13 +52,13 @@ For user support beyond what is avilable on these wiki pages. Please go to the g
 
 [2015.003: Just-Testing : 2.5 Rerunning PyNN scripts](https://github.com/SpiNNakerManchester/SpiNNakerManchester.github.io/wiki/2015.003:-Just-Testing-:-2.5-Rerunning-PyNN-scripts)
 
-1. spynnaker pre-release 2015.005 (Arbitrary)
+#spynnaker pre-release 2015.005 (Arbitrary)
 
 [2015.005:Arbitrary: fill me in]()
 
 We hope you like the software and find it useful from The SpiNNaker software team
 
-1. developer documentation
+#developer documentation
 
 [Offline viewing of the wiki pages](https://github.com/SpiNNakerManchester/SpiNNakerManchester.github.io/wiki/Offline-viewing-of-the-wiki-pages)
 
