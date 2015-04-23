@@ -1,3 +1,5 @@
+#spynnaker version 2015.004 (Little-Rascal)
+
 [2015.004: Little-Rascal : 0.1 PyNN on SpiNNaker Pre release Installation Guide](2015.004%3a-Little-Rascal-%3a-0.1-PyNN-on-SpiNNaker-Pre-release-Installation-Guide)
 
 [2015.004: Little-Rascal : 0.2 PyNN on SpiNNaker Installation Guide](2015.004%3a-Little-Rascal-%3a-0.2-PyNN-on-SpiNNaker-Installation-Guide)
