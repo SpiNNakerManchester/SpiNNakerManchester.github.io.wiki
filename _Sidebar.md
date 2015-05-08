@@ -48,9 +48,9 @@
 
 [2015.003: Just-Testing : 2.5 Rerunning PyNN scripts](2015.003%3a-Just-Testing-%3a-2.5-Rerunning-PyNN-scripts)
 
-#spynnaker pre-release 2015.005 (Arbitrary)
+#spynnaker pre-release 2015.005 ("Arbitrary")
 
-[2015.005:Arbitrary: fill me in]()
+[2015.005:"Arbitrary": fill me in]()
 
 [2015.005: "Arbitrary": 1.4 Model Magic Numbers](https://github.com/SpiNNakerManchester/SpiNNakerManchester.github.io/wiki/2015.005:-%22Arbitrary%22:-1.4:-Model-magic-numbers)
 
