@@ -54,7 +54,7 @@ For user support beyond what is available on these wiki pages. Please go to the 
 
 #spynnaker pre-release 2015.005 (Arbitrary)
 
-[2015.005:Arbitrary: fill me in]()
+[2015.005:"Arbitrary": fill me in]()
 
 We hope you like the software and find it useful from The SpiNNaker software team
 
