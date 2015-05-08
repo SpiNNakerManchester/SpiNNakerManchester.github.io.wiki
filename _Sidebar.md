@@ -52,6 +52,8 @@
 
 [2015.005:Arbitrary: fill me in]()
 
+[2015.005: "Arbitrary": 1.4 Model Magic Numbers](https://github.com/SpiNNakerManchester/SpiNNakerManchester.github.io/wiki/2015.005:-%22Arbitrary%22:-1.4:-Model-magic-numbers)
+
 We hope you like the software and find it useful from The SpiNNaker software team
 
 #developer documentation
