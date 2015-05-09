@@ -56,6 +56,10 @@ For user support beyond what is available on these wiki pages. Please go to the 
 
 [2015.005:"Arbitrary": fill me in]()
 
+[2015.005: "Arbitrary": 1.4: Model magic numbers](2015.005:-%22Arbitrary%22:-1.4:-Model-magic-numbers)
+
+[2015.005: "Arbitrary": 3.1 Microcortial column demo 10%](2015.005:-%22Arbitrary%22:-3.1-Microcortial-column-demo-10%25)
+
 We hope you like the software and find it useful from The SpiNNaker software team
 
 #developer documentation
