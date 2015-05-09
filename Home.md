@@ -54,9 +54,9 @@ For user support beyond what is available on these wiki pages. Please go to the 
 
 #spynnaker pre-release 2015.005 (Arbitrary)
 
-[2015.005:"Arbitrary": fill me in](https://github.com/SpiNNakerManchester/SpiNNakerManchester.github.io/wiki/Home/)
+[2015.005:"Arbitrary": fill me in](Home/)
 
-[2015.005: "Arbitrary": 1.4: Model magic numbers](2015.005:-%22Arbitrary%22:-1.4:-Model-magic-numbers)
+[2015.005: "Arbitrary": 1.4: Model magic numbers](2015.005%3a-%22Arbitrary%22%3a-1.4%3a-Model-magic-numbers)
 
 [2015.005: "Arbitrary": 3.1 Microcortial column demo 10%](2015.005%3a-%22Arbitrary%22%3a-3.1-Microcortial-column-demo-10%25)
 
