@@ -52,7 +52,9 @@
 
 [2015.005:"Arbitrary": fill me in]()
 
-[2015.005: "Arbitrary": 1.4 Model Magic Numbers](https://github.com/SpiNNakerManchester/SpiNNakerManchester.github.io/wiki/2015.005:-%22Arbitrary%22:-1.4:-Model-magic-numbers)
+[2015.005: "Arbitrary": 1.4 Model Magic Numbers](2015.005%3a-%22Arbitrary%22%3a-1.4%3a-Model-magic-numbers)
+
+[2015.005: "Arbitrary": 3.1 Microcortial column demo 10%](2015.005%3a-%22Arbitrary%22%3a-3.1-Microcortial-column-demo-10%25)
 
 #developer documentation
 
