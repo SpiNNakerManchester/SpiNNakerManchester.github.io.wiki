@@ -2,6 +2,12 @@ Welcome to the github.SpiNNakerManchester.io wiki!
 
 For user support beyond what is available on these wiki pages. Please go to the google group located at: http://tinyurl.com/SpiNNakerUserGroup
 
+It is worth noting that this page is being obsoleted and the spinnaker documentation can be found here:
+
+http://spinnakermanchester.github.io
+
+Below is the preivous supported releases:
+
 #spynnaker version 2015.004 (Little-Rascal)
 
 [2015.004: Little-Rascal : 0.1 PyNN on SpiNNaker Pre release Installation Guide](2015.004%3a-Little-Rascal-%3a-0.1-PyNN-on-SpiNNaker-Pre-release-Installation-Guide)
